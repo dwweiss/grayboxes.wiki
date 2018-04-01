@@ -3,7 +3,7 @@ alt="IMAGE ALT TEXT HERE" width="30" height="30" border="10" />
 &nbsp;  &nbsp; <em><b><font size="20"> grayboxes </font></b></em>
 
 
-Gray box models of heat transfer, fluid flow and structural mechanics
+Gray box models of processes  
 
 
 <!--
