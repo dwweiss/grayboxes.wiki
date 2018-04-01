@@ -1,0 +1,47 @@
+### Libraries
+
+<!--
+###### FEN03 
+- The FEniCS project: **FEniCS**, 2003-, [fenicsproject.org](https://fenicsproject.org/pub/tutorial/pdf/fenics-tutorial-vol1.pdf) [Online; accessed 2018-03-15], [Pdf](https://launchpadlibrarian.net/83776282/fenics-book-2011-10-27-final.pdf)
+-->
+
+###### MIN80 
+- J. J. Moré, B. S. Garbow, and K. E. Hillstrom: The **MINPACK** project, 1980-, [wikipedia.org/wiki/MINPACK](https://en.wikipedia.org/wiki/MINPACK) [Online; accessed 2018-01-08], [Pdf](http://www.mcs.anl.gov/~more/ANL8074a.pdf)
+
+###### MPI18 
+- **MPI** Forum: Message Passing Interface, [mpi-forum.org](http://mpi-forum.org/docs/) [Online; accessed 2018-03-14]
+
+###### NLB15
+- E. Zuev: **Neurolab**, 2015-02-06, [pypi.python.org/pypi/neurolab](https://pypi.python.org/pypi/neurolab) [Online; accessed 2018-01-23]
+
+###### SCI18 
+- **SciPy**: Open Source Scientific Tools for Python, 2001-, scipy.org [Online; accessed 2018-01-08], [Html](https://docs.scipy.org/doc/scipy/reference/tutorial/optimize.html)
+
+***
+
+### References
+
+###### BAC11
+- P. Bacher, H. Madsen: Identifying suitable models for the heat dynamics of buildings, Energy and Buildings 43 (2011) 1511–1522
+
+###### BOH06
+
+- T. P. Bohlin: Practical grey-box process identification, Theory and applications (Advances in industrial control), Springer (London), 2006, ISBN: 978-1-846-28402-1
+
+###### HAU08
+- J. Hauth: Grey Box Modelling for Nonlinear Systems. PhD thesis, Technische Universität Kaiserslautern, 2008
+
+###### VAL09
+- K. Valen-Sendstad, H. P. Langtangen, B. A. Pettersson Reif, K. A. Mardal: Implementing a k-epsilon Turbulence Model in the FEniCS FiniteElement Programming Environment,  Proc. of Fifth National Conference on Computational Mechanics (MekIT'09), 2009, [Pdf](https://www.researchgate.net/publication/51994398_Implementing_a_k-epsilon_Turbulence_Model_in_the_FEniCS_Finite_Element_Programming_Environment), [Code](https://launchpad.net/cbcpdesys/+download)
+
+###### WEI07
+- D. Weiss, K. H. Christensen and J. K. Kristensen: Computerized calibration of thermo-mechanical welding models, H. Cerjak, H.K.D.H. Bhadeshia, E. Kozeschnik. (Eds.): Mathematical Modelling of Weld Phenomena 8, 2007, Verlag der Technischen Universität Graz, pp. 469-484, 
+[Pdf](https://github.com/dwweiss/pmLib/blob/master/doc/modelling/2006%20Graz%20Weiss%20et%20al.pdf)
+
+###### WHI13
+- B. Whiten: Model completion and validation using inversion of grey box models, ANZIAM J., 54 (CTAC 2012) pp. C187–C199, 2013, [Pdf](https://journal.austms.org.au/ojs/index.php/ANZIAMJ/article/view/6125/1682)
+
+###### WIK18
+- Wikipedia: Grey box model. Wikimedia Foundation, [en.wikipedia.org/wiki/Grey_box_model](https://en.wikipedia.org/wiki/Grey_box_model) [Online; accessed 2018-03-28]
+
+<div align="right"><a href="https://github.com/dwweiss/pmLib/wiki/Home/#pmlib">Home</a></div>
