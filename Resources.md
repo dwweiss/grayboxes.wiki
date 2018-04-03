@@ -1,6 +1,5 @@
-
 #### Installation
-- [Instruction for Linux system with IDE and required libraries](https://github.com/dwweiss/pmLib/blob/master/doc/installation/installation.md#installation-proposal)
+- [Instruction for Linux system with IDE and required libraries](https://github.com/dwweiss/grayBoxes/blob/master/doc/installation/installation.md#installation-proposal)
 - [Optional Anaconda packages](https://www.anaconda.com/download/)
 - [Optional Canopy packages (Enthought)](https://store.enthought.com/downloads/)
 <!--
@@ -26,7 +25,7 @@
          [[pdf]](https://fenicsproject.org/pub/tutorial/pdf/fenics-tutorial-vol1.pdf),
          [[Example codes]](https://fenicsproject.org/pub/tutorial/python/vol1/), 
          [[Example grids]](https://fenicsproject.org/pub/data/meshes/)
-- [XML mesh file conversion for Fenics](https://github.com/dwweiss/pmLib/blob/master/doc/mesh/fenics.md#generate-xml-mesh-file-for-fenics)
+- [XML mesh file conversion for Fenics](https://github.com/dwweiss/grayboxes/blob/master/doc/mesh/fenics.md#generate-xml-mesh-file-for-fenics)
 
 --------------------------- -->
 #### Graphic User Interface
@@ -81,4 +80,4 @@
     ⛲  &#26F2;  ⛳  &#26F3;  ⛵  &#26F5;  ⛺  &#26FA;  ⛽  &#26FD;	 	
 -->
 
-<div align="right"><a href="https://github.com/dwweiss/pmLib/wiki/Home/#pmlib">Home</a></div>
+<div align="right"><a href="Home">Home</a></div>
