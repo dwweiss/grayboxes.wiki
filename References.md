@@ -36,7 +36,7 @@
 
 ###### WEI07
 - D. Weiss, K. H. Christensen and J. K. Kristensen: Computerized calibration of thermo-mechanical welding models, H. Cerjak, H.K.D.H. Bhadeshia, E. Kozeschnik. (Eds.): Mathematical Modelling of Weld Phenomena 8, 2007, Verlag der Technischen Universität Graz, pp. 469-484, 
-[Pdf](https://github.com/dwweiss/pmLib/blob/master/doc/modelling/2006%20Graz%20Weiss%20et%20al.pdf)
+[Pdf](https://github.com/dwweiss/grayboxes/blob/master/doc/modelling/2006%20Graz%20Weiss%20et%20al.pdf)
 
 ###### WHI13
 - B. Whiten: Model completion and validation using inversion of grey box models, ANZIAM J., 54 (CTAC 2012) pp. C187–C199, 2013, [Pdf](https://journal.austms.org.au/ojs/index.php/ANZIAMJ/article/view/6125/1682)
