@@ -18,7 +18,7 @@ An overwiew of the core class dependency is given in [Figure 1](#figure-1--class
 
 - The functionality for parallel execution of method _Model.predict()_ is isolated in module _parallel_. 
 
-- _Operation_ is a convenience class for calling the operations implemented in _Forward_, _Sensitivity_, _Optimum_ and _Inverse_ in a unified way. 
+- _Operation_ is a convenience class for calling the operations implemented in _Forward_, _Sensitivity_, _Optimum_ and _Inverse_ in a unified way, see [Fig. 1.2](#figure-2--class-dependency)
 
 <br>
 
