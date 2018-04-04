@@ -2,9 +2,6 @@
 - [Instruction for Linux system with IDE and required libraries](https://github.com/dwweiss/grayBoxes/blob/master/doc/installation/installation.md#installation-proposal)
 - [Optional Anaconda packages](https://www.anaconda.com/download/)
 - [Optional Canopy packages (Enthought)](https://store.enthought.com/downloads/)
-<!--
-- [Optional Windows binaries of packages](https://www.lfd.uci.edu/~gohlke/pythonlibs/)
--->
 
 <!--
 #### Parallelization
@@ -18,16 +15,16 @@
 - [Keras - Deep Learning](https://keras.io/)
 - [TensorFlow (Google)](https://www.tensorflow.org/install/)
 
-<!-- --------
 
+<!-- 
 #### Finite Element Method
 - Fenics [[html]](https://fenicsproject.org/pub/tutorial/html/ftut1.html), 
          [[pdf]](https://fenicsproject.org/pub/tutorial/pdf/fenics-tutorial-vol1.pdf),
          [[Example codes]](https://fenicsproject.org/pub/tutorial/python/vol1/), 
          [[Example grids]](https://fenicsproject.org/pub/data/meshes/)
 - [XML mesh file conversion for Fenics](https://github.com/dwweiss/grayboxes/blob/master/doc/mesh/fenics.md#generate-xml-mesh-file-for-fenics)
+-->
 
---------------------------- -->
 #### Graphic User Interface
 
 - [traitsUI](http://docs.enthought.com/traitsui/index.html)
@@ -41,7 +38,6 @@
 
 
 <!--
-
 - [Style](http://www.apsstylemanual.org/apsHouseStyle/synopsis.htm)
 
 ***
