@@ -140,12 +140,12 @@ families will be converted to cooperator relationships, see
              Jensen family                                Christensen family
                   |                                               |
                   |                                               |
-       +------followers------+                              +--followers-+
-       |          |          |                              |            |
-       |          |          |                              |            |
-       v          v          v                              v            v
-     Henrik     Jytte      Jens                       Sanne            Pia
-    (father)   (mother)   (son)                     (daughter)       (mother)
+       +------followers------+                              +--followers--+
+       |          |          |                              |             |
+       |          |          |                              |             |
+       v          v          v                              v             v
+     Henrik     Jytte      Jens                         Sanne            Pia
+    (father)   (mother)   (son)                       (daughter)       (mother)
 
 ##### Figure 4 : Initial situation, 2 families with 2 independent leaders
 
@@ -154,12 +154,12 @@ families will be converted to cooperator relationships, see
               Jensen family                                Christensen family
                   |                                               |
                   |                                               |
-       +------followers------+ .......cooperator.........   +--followers-+
-       |          |          |                          :   |            |
-       |          |          |                          :   |            |
-       v          v          v                          v   v            v
+       +------followers------+ .......cooperator.........   +--followers--+
+       |          |          |                          :   |             |
+       |          |          |                          :   |             |
+       v          v          v                          v   v             v
      Henrik     Jytte      Jens <......cooperator...... Sanne            Pia
-    (father)   (mother)   (son)                      (daughter)       (mother)
+    (father)   (mother)   (son)                       (daughter)       (mother)
 
 ##### Figure 5 : Cooperation between the 2 families, still 2 independent leaders
 
@@ -234,7 +234,7 @@ line).
      |          |          :  Jensen Jr. family  :            |
      |          |          :  |               |  :            |
      v          v          v  v               v  v            v
-     Henrik     Jytte      Jens               Sanne           Pia
+     Henrik     Jytte      Jens               Sanne          Pia
     (father)  (mother)  (son & husband)  (wife & daughter)  (mother)
 
 ##### Figure 7 : Marrriage, creation of a new leader (Jensen Junior family)
