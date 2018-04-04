@@ -17,8 +17,7 @@ conservative leader-follower relationships (authoritarian) is extended by
 leader-cooperator relationships (partnership). The differentiation into
 leader-follower and leader-cooperator relationships allows the creation of
 complex object structures which can coexist in space, time or abstract
-contexts, [Figure 1](#figure-1--subdomains-classic-tree-structure-extended-by-cooperators).
-
+contexts, [Figure 1](#figure-1--subdomains-on-classic-tree-structure-extended-by-cooperators)
 The preprocesses, tasks and postprocesses on all subdomains are called 
 recursively starting with the _root_() subdomain. The code execution 
 sequence is shown in [Figure 2](#figure-2--code-excution-sequence-of-root).
