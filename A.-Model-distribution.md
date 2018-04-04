@@ -17,10 +17,10 @@ conservative leader-follower relationships (authoritarian) is extended by
 leader-cooperator relationships (partnership). The differentiation into
 leader-follower and leader-cooperator relationships allows the creation of
 complex object structures which can coexist in space, time or abstract
-contexts, [Figure 1](#figure-1--subdomains-on-classic-tree-structure-extended-by-cooperators)
+contexts, [Fig. 1](#figure-1--subdomains-on-classic-tree-structure-extended-by-cooperators)
 The preprocesses, tasks and postprocesses on all subdomains are called 
 recursively starting with the _root_() subdomain. The code execution 
-sequence is shown in [Figure 2](#figure-2--code-excution-sequence-of-root).
+sequence is shown in [Fig. 2](#figure-2--code-excution-sequence-of-root).
  
 <br>
 
@@ -69,7 +69,7 @@ This structure supports:
 The &lowbar;&lowbar;_call_&lowbar;&lowbar;() function calls _pre_(), _control_() and _post_() of 
 followers and cooperators recursively. The iterative or transient 
 repetition of the _task_() method is controlled by method _control_() 
-of the _Loop_ class, [Figure 3](#figure-3--recursive-call-of-pre-control-and-post)
+of the _Loop_ class, see [Fig. 3](#figure-3--recursive-call-of-pre-control-and-post).
 
 <br>
 
@@ -93,7 +93,7 @@ of the _Loop_ class, [Figure 3](#figure-3--recursive-call-of-pre-control-and-pos
 
 ##### Figure 3 : Recursive call of pre(), control() and post()
 
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+<div align="right"><a href="Home">Home</a></div>
 
 ### 2 Followers versus Cooperators
 
@@ -114,7 +114,7 @@ Leader objects have limited permissions when interacting with cooperators:
  - A typical cooperator is an object providing properties of matter. It has
    only a pre-process (e.g. loading data) and getter-methods.
 
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+<div align="right"><a href="Home">Home</a></div>
 
 ### 3. Object Connection
 
@@ -131,7 +131,7 @@ from two family objects, their follower relationship to the originating
 families will be converted to cooperator relationships, see 
 [Example 2](#example-2--marriage).
 
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+<div align="right"><a href="Home">Home</a></div>
 
 ### Example 1 : Engagement
 
@@ -212,7 +212,7 @@ families will be converted to cooperator relationships, see
 
 ##### Figure 6 : Code segment - Cooperation between the 2 families, still 2 independent leaders
 
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+<div align="right"><a href="Home">Home</a></div>
 
 ### Example 2 : Marriage
 
@@ -289,4 +289,4 @@ line).
     
 ##### Figure 8 : Code segment - Marrriage, creation of a new leader (Jensen Junior family)
 
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+<div align="right"><a href="Home">Home</a></div>
