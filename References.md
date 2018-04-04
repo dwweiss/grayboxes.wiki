@@ -19,6 +19,8 @@
 
 ***
 
+<div align="right"><a href="Home">Home</a></div>
+
 ### References
 
 ###### BAC11
@@ -44,4 +46,4 @@
 ###### WIK18
 - Wikipedia: Grey box model. Wikimedia Foundation, [en.wikipedia.org/wiki/Grey_box_model](https://en.wikipedia.org/wiki/Grey_box_model) [Online; accessed 2018-03-28]
 
-<div align="right"><a href="https://github.com/dwweiss/pmLib/wiki/Home/#pmlib">Home</a></div>
+<div align="right"><a href="Home">Home</a></div>
