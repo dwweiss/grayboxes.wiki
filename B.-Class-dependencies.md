@@ -12,13 +12,13 @@
 
 ### 1. Core
 
-An overwiew of the core class dependency is given in [Figure 1](#figure-1--class-dependency). All modules contain test code.
+An overwiew of the core class dependency is given in [Fig. 1.1](#figure-11--class-dependency). All modules contain test code.
 
 - Module _plotArrays_ in the _grayboxes_ main path is only required for executing the examples implemented in the test part of the modules. 
 
 - The functionality for parallel execution of method _Model.predict()_ is isolated in module _parallel_. 
 
-- _Operation_ is a convenience class for calling the operations implemented in _Forward_, _Sensitivity_, _Optimum_ and _Inverse_ in a unified way, see [Fig. 1.2](#figure-2--class-dependency)
+- _Operation_ is a convenience class for calling the operations implemented in _Forward_, _Sensitivity_, _Optimum_ and _Inverse_ in a unified way, see [Fig. 1.2](#figure-12--class-dependency)
 
 <br>
 
@@ -49,9 +49,11 @@ An overwiew of the core class dependency is given in [Figure 1](#figure-1--class
              ======                     -----------  ---------
              Hybrid   <==aggregation==  Theoretical, Empirical
              ======                     -----------  ---------
-###### Figure 1 : Class dependency 
+###### Figure 1.1 : Class dependency 
 
-<br>
+***
+<div align="right"><a href="Home">Home</a></div> 
+
 
 #### 1.2. Operations
 
@@ -78,7 +80,7 @@ An overwiew of the core class dependency is given in [Figure 1](#figure-1--class
             Operation  <==aggregation== Forward, Sensitivity, Optimum, Inverse
             =========
 
-###### Figure 2 : Class dependency
+###### Figure 1.2 : Class dependency
 
 
 <!-- -------------------------
@@ -101,8 +103,6 @@ Defines a parameter with:
 - sampling rate,
 - rate-of-change (d(Parameter)/dt)
 
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div> 
-
 #### 2.2 Class Property
 
 Adds temperature and pressure Parameter to a Parameter and provides call of
@@ -114,8 +114,6 @@ Property value as function of temperature, pressure etc.
             self.T = Parameter(identifier='T', unit='K', absolute=True)
             self.p = Parameter(identifier='p', unit='Pa', absolute=True)
 
-
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
 #### 2.3 Class Matter 
 
@@ -158,4 +156,4 @@ Property value as function of temperature, pressure etc.
 ###### Figure 3 : Class dependency
 ------------------------------------- -->
 
-<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+<div align="right"><a href="Home">Home</a></div> 
