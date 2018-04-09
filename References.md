@@ -24,14 +24,20 @@
 ### References
 
 ###### BAC11
-> P. Bacher, H. Madsen: Identifying suitable models for the heat dynamics of buildings, Energy and Buildings 43 (2011) 1511–1522
+> P. Bacher, H. Madsen: Identifying suitable models for the heat dynamics of buildings, Energy and Buildings 43 (2011) 1511–1522, [Pdf](http://henrikmadsen.org/wp-content/uploads/2014/05/Journal_article_-_2011_-_Identifying_suitable_models_for_the_heat_dynamics_of_buildings.pdf)
 
 ###### BOH06
-
 > T. P. Bohlin: Practical grey-box process identification, Theory and applications (Advances in industrial control), Springer (London), 2006, ISBN: 978-1-846-28402-1
 
 ###### HAU08
-> J. Hauth: Grey Box Modelling for Nonlinear Systems. PhD thesis, Technische Universität Kaiserslautern, 2008
+> J. Hauth: Grey Box Modelling for Nonlinear Systems. PhD thesis, Technische Universität Kaiserslautern, 2008, [Pdf](https://kluedo.ub.uni-kl.de/files/2045/diss.pdf)
+
+###### LJU01
+> L. Ljung: Black-box Models from Input-output Measurements, Proc. of IEEE Instrumentation and Measurement
+Technology Conference, Budapest, Hungary, 2001, [Pdf](http://www.control.isy.liu.se/research/reports/2001/2362.pdf)
+
+###### LJU10 
+> L. Ljung: Approaches to Identification of Nonlinear Systems. Proc. of 29th Chinese Control Conference, 2010, [Pdf](https://pdfs.semanticscholar.org/f1c3/b19aafb9d467de9771d6bf84bb59dff36155.pdf)
 
 ###### VAL09
 > K. Valen-Sendstad, H. P. Langtangen, B. A. Pettersson Reif, K. A. Mardal: Implementing a k-epsilon Turbulence Model in the FEniCS FiniteElement Programming Environment,  Proc. of Fifth National Conference on Computational Mechanics (MekIT'09), 2009, [Pdf](https://www.researchgate.net/publication/51994398_Implementing_a_k-epsilon_Turbulence_Model_in_the_FEniCS_Finite_Element_Programming_Environment), [Code](https://launchpad.net/cbcpdesys/+download)
@@ -48,7 +54,5 @@
 
 ###### WIK18
 > Wikipedia: Grey box model. Wikimedia Foundation, [en.wikipedia.org/wiki/Grey_box_model](https://en.wikipedia.org/wiki/Grey_box_model) [Online; accessed 2018-03-28]
-
-<a id='ab'>AB</a>
 
 <div align="right"><a href="Home">Home</a></div>
