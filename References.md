@@ -47,7 +47,7 @@ Technology Conference, Budapest, Hungary, 2001, [Pdf](http://www.control.isy.liu
 [Pdf](https://github.com/dwweiss/grayboxes/blob/master/doc/modelling/2006%20Graz%20Weiss%20et%20al.pdf)
 
 ###### WHI94
-> B. Whiten: Determination of parameter relations within non-linear models, Signum Newsletter, Special Interest Group on Numerical mathematics, Vol. 29, No. 3 &amp; 4, 1994, ACM Press, pp. 2-5)
+> B. Whiten: Determination of parameter relations within non-linear models, Signum Newsletter, Special Interest Group on Numerical mathematics, Vol. 29, No. 3 &amp; 4, 1994, ACM Press, pp. 2-5
 
 ###### WHI13
 > B. Whiten: Model completion and validation using inversion of grey box models, ANZIAM J., 54 (CTAC 2012) pp. C187–C199, 2013, [Pdf](https://journal.austms.org.au/ojs/index.php/ANZIAMJ/article/view/6125/1682)
