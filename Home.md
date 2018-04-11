@@ -1,9 +1,9 @@
-<img src="https://github.com/dwweiss/grayboxes/blob/master/doc/logo/logo.jpeg"
-alt="IMAGE ALT TEXT HERE" width="30" height="30" border="10" />
+<img src="https://github.com/dwweiss/grayboxes/blob/master/doc/logo/logo_bw_rot.png"
+alt="IMAGE ALT TEXT HERE" width="35" height="35" border="10" />
 &nbsp;  &nbsp; <em><b><font size="20"> grayboxes </font></b></em>
 
 
-Gray box models in process modelling
+Implementation of gray box models in process modelling
 
 ***
 
