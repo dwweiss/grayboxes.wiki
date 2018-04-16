@@ -24,7 +24,7 @@ An overwiew of the core class dependency is given in [Fig. 1.1](#figure-11--clas
 
 #### 1.1. Models
 
-    Models: (Theoretical, Empirical, Hybrid)
+    Models: (Implementation of white boxes, see Model.predict and Model.f)
     --------------------------------------------------------------------------
               Base
                 ^
@@ -33,6 +33,11 @@ An overwiew of the core class dependency is given in [Fig. 1.1](#figure-11--clas
                 ^
                 |
               Move   <==aggregation== xyz
+
+
+    Models: (Model, Theoretical, Empirical, Hybrid)
+    --------------------------------------------------------------------------
+              Base
                 ^
                 |
               Model
