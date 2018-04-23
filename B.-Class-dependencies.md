@@ -26,6 +26,7 @@ An overwiew of the core class dependency is given in [Fig. 1.1](#figure-11--clas
 
     Models: (Implementation of white boxes, see Model.predict and Model.f)
     --------------------------------------------------------------------------
+
               Base
                 ^
                 |
@@ -35,25 +36,27 @@ An overwiew of the core class dependency is given in [Fig. 1.1](#figure-11--clas
               Move   <==aggregation== xyz
 
 
-    Models: (Model, Theoretical, Empirical, Hybrid)
-    --------------------------------------------------------------------------
-              Base
-                ^
-                |
-              Model
-              ^   ^
-              |   |
-    -----------   ---------
-    Theoretical   Empirical  <==aggregation== Neural
-    -----------   ---------
-                                                              .
-                                                              .
-              Model
-                ^
-                |
-             ======                     -----------  ---------
-             Hybrid   <==aggregation==  Theoretical, Empirical
-             ======                     -----------  ---------
+    Models: (Model and White, LightGray, MediumGray, DarkGray, Black)
+    --------------------------------------------------------------------------        
+
+             Base
+               ^
+               |
+             Model
+               ^
+               |
+      +--------+----------+----------+-----------+
+      |        |          |          |           |
+    -----  ---------      |          |         =====
+    White  LightGray      |          |         Black   <==aggregation=== Neural
+    -----  ---------      |          |         =====
+                          |       --------
+                          |       DarkGray   <==aggregation=== Black
+                          |       --------
+                      ----------
+                      MediumGray   <==aggregation=== Black
+                      ----------
+
 ###### Figure 1.1 : Class dependency 
 
 ***
@@ -64,11 +67,12 @@ An overwiew of the core class dependency is given in [Fig. 1.1](#figure-11--clas
 
     Operations: (Forward, Sensitivity, Optimum, Inverse)
     --------------------------------------------------------------------------
+
               Base
                 ^
-                |                       -----------  ---------  ======
-             Forward  <==aggregation==  Theoretical, Empirical, Hybrid
-              ^   ^                     -----------  ---------  ======
+                |                      
+             Forward  <==aggregation== White, LightGr, MediumGr, DarkGr, Black
+              ^   ^                     
               |   |
     Sensitivity   Optimum
                      ^
