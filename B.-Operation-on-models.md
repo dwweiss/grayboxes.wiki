@@ -50,7 +50,7 @@ The top-level class inheritance is shown in [Fig. 1](#figure-1--class-inheritanc
 <br>
 
 |Operation <br> class|Retur-<br>ned _x_|Retur-<br>ned _y_|Para-<br>meter _x_| Para-<br>meter _y_|_ranges_, <br>_shape_, <br> _n_|           
-|:--|:--|:--|:--|:--:|:--:|
+|:--|:--|:--|:--|:--|:--|
 | | 1D or 2D array| 1D or 2D array| 2D array| 1D array|1D array of min/max pairs, <br> string, <br> 1D array of int| 
 |_Forward_     | copy of <br> parameter _x_ (2D)| predicted _y_(_x_) (2D) | multiple <br> input parameters | - | &#x2714;| 
 |_Sensitivity_ | reference <br> point _x_<sub>ref</sub> (1D)| gradient _dy(x)_/_dx_ (2D)| multiple <br>input parameters| - | &#x2714;| 
