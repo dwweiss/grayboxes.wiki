@@ -33,7 +33,7 @@ The following terminology should be used in the following:
 - **y** as return value is result of prediction or final optimum; as parameter it is target of inverse forward 
 - **OPT** is a dictionary with training options, see classes _Black_ and _LightGray_
         
-The top-level class inheritance is shown in [Fig. 1](#figure-1--class-inheritance-on-operation-level).  The features of the operations classes are summarized in [Tab. 1](#table-1-features-of-operation-classes).
+The top-level class inheritance is shown in [Fig. 1](#figure-1--class-inheritance-on-operation-level).  The features of the operations classes are summarized in [Tab. 1](#table-1-input-and-output-of-operation-classes).
 
                Base
                  ^ 
@@ -58,7 +58,7 @@ The top-level class inheritance is shown in [Fig. 1](#figure-1--class-inheritanc
 |_Maximum_|_x_<sub>max</sub> at optimal <br> _y_<sub>max</sub> (1D)|optimal _y_<sub>max</sub> (1D)| multiple <br>initial points | - | &#x2714; | 
 |_Inverse_|_x_<sub>inv</sub> at optimal <br> _y_<sub>inv</sub> (1D)|optimal _y_<sub>inv</sub> (1D)| multiple <br>initial points | target _y_<sub>inv</sub>| &#x2714; |
 
-###### Table 1: Features of operation classes
+###### Table 1: Input and output of operation classes
 <br>
 
 The above mentioned operations operate on instances of children of the _Model_ class. Such models provide model training, evaluation and prediction for multiple data points. There are two options for model definition:
