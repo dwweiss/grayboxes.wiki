@@ -1,12 +1,12 @@
 ### Content 
 
-- [1. Recursive Call of Control Loop](#1-recursive-call-of-control-loop)
-- [2. Followers vs Cooperators](#2-followers-versus-cooperators)
-- [3. Object Connection](#3-object-connection)
+- [1. Recursive call of control loop](#1-recursive-call-of-control-loop)
+- [2. Followers vs cooperators](#2-followers-versus-cooperators)
+- [3. Object connection](#3-object-connection)
 - [Example 1](#example-1--engagement)
 - [Example 2](#example-2--marriage)
       
-### 1. Recursive Call of Control Loop
+### 1. Recursive call of control loop
        
 All models except purely empirical ones are based on theoretical submodels.
 The parent class of white box models is class _Theoretical_. Building complexer 
@@ -95,7 +95,7 @@ of the _Loop_ class, see [Fig. 3](#figure-3--recursive-call-of-pre-control-and-p
 
 <div align="right"><a href="Home">Home</a></div>
 
-### 2 Followers versus Cooperators
+### 2 Followers versus cooperators
 
 Leader objects have limited permissions when interacting with cooperators:
 
@@ -116,7 +116,7 @@ Leader objects have limited permissions when interacting with cooperators:
 
 <div align="right"><a href="Home">Home</a></div>
 
-### 3. Object Connection
+### 3. Object connection
 
 The concept is comparable to relationships in or between human groups
 with hard "leader-follower" character. Beside such relationships, human
