@@ -33,7 +33,7 @@ The following terminology should be used in the following:
 - **y** as return value is result of prediction or final optimum; as parameter it is target of inverse forward 
 - **OPT** is a dictionary with training options, see classes _Black_ and _LightGray_
         
-The top-level class inheritance is shown in [Fig. 1](#figure-1--class-inheritance-on-operation-level).  The features of the operations classes are summarized in [Tab. 1](#table-1-input-and-output-of-operation-classes).
+The top-level class inheritance is shown in [Fig. 1](#figure-1--class-inheritance-on-operation-level).  The input and output of the operations classes are summarized in [Tab. 1](#table-1-input-and-output-of-operation-classes).
 
                Base
                  ^ 
