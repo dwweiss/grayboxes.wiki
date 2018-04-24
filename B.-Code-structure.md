@@ -186,7 +186,7 @@ Create operation, assign instance of _Model_ or function _f_(_x_) with model col
   
     kwargs = {'key0': val0, 'key1': val1, ..}
     norm = op(X=X, Y=Y, **kwargs) or 
-    norm = op(XY=(X, Y), **kwargs) 
+    norm = op(XY=(X,Y), **kwargs) 
  ***     
   Operation (prediction or optimization) on created model:
   
