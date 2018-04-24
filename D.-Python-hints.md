@@ -10,7 +10,7 @@ This sections presents selected commands useful for model creation.
 
 ***
 
-### Replace Class Method
+### Replace class method
 
 Assignment of a new method to a class instance with access to _self_.* members. Note that the change is only active in instance _foo_ of class _Test_. Other instances of class _Test_ will not be affected.
 
@@ -40,7 +40,7 @@ Assignment of a new method to a class instance with access to _self_.* members. 
 
 ***
 
-### Numpy Arrays
+### Numpy arrays
 
 #### Merge rows 
     x = np.array([[1, 2],  y = np.array([[5, 6]])  z = np.r_[x, y] ==> [[1, 2], 
