@@ -201,6 +201,8 @@ Create operation, assign instance of _Model_ or function _f_(_x_) with model col
 
     x, y = OPERATION(model=MODEL, f=F, x=x, y=y, **kwargs)
     x, y = OPERATION(color=COLOR,      x=x, y=y, **kwargs)
+
+<div align="right"><a href="Home">Home</a></div> 
       
 ### Examples
    
