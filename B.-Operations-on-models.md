@@ -33,7 +33,7 @@ The following terminology should be used in the following:
 - **y** as return value is result of prediction or final optimum; as parameter it is target of inverse forward 
 - **OPT** is a dictionary with training options, see classes _Black_ and _LightGray_
         
-The top-level class inheritance is shown in [Fig. 1](#figure-1--class-dependency-on-operation-level).
+The top-level class inheritance is shown in [Fig. 1](#figure-1--class-inheritance-on-operation-level).  The features of the operations classes are summarized in [Tab. 1](#table-1-features-of-operation-classes).
 
                Base
                  ^ 
@@ -46,7 +46,7 @@ The top-level class inheritance is shown in [Fig. 1](#figure-1--class-dependency
                    |     |
               Maximum   Inverse
     
-###### Figure 1:  Class dependency on operation level 
+###### Figure 1:  Class inheritance on operation level 
 <br>
 
 |Operation <br> class|Retur-<br>ned _x_|Retur-<br>ned _y_|Para-<br>meter _x_| Para-<br>meter _y_|_ranges_ <br>_shape_ <br> _n_|           
@@ -107,7 +107,7 @@ _Operation_ is a convenience class proving a unified access to all operations (_
 
 ### Models
 
-- The classes _White_, _LightGray_, _MediumGray_, _DarkGray_ and _Black_ are children of class _Model_, see  [Fig. 4](#figure-4-inheritance-of-model-classes). Class _Black_ is an aggregate of the classes  _MediumGray_ and _DarkGray_.  Class _Neural_ is an aggregate of class _Black_. 
+- The classes _White_, _LightGray_, _MediumGray_, _DarkGray_ and _Black_ are children of class _Model_, see  [Fig. 4](#figure-4-inheritance-of-model-classes). Class _Black_ is an aggregate of the classes  _MediumGray_ and _DarkGray_.  Class _Neural_ is an aggregate of class _Black_, see [Tab. 2](#table-2-features-of-model-classes)
 
                 Base
                   ^
