@@ -4,15 +4,7 @@
   - [Models](#models)
   - [Summary of operations](#summary-of-operations)
   - [Examples](#examples)
-
-<!--
-- [2. Properties and matter](#2-properties-and-matter)
-  - [2.1. Class Parameter](#21-class-parameter)
-  - [2.2. Class Property](#22-class-property)
-  - [2.3. Class Matter](#23-class-matter)
--->
 ***
-
 This section gives an overview of the core structure and is structured into the operations _Forward_, _Sensitivity_, 
   _Minimum_, _Maximum_ and _Inverse_, two options for model assignment and a summary of all operation options.
 
@@ -37,10 +29,9 @@ The following terminology should be used in the following:
 - **COLOR** is a string indicating the model color, e.g. 'darkGray'
 - **F** a method or an external function (without _self_-attribute), e.g.  _def_ **f**(_x_)
 - **X** and **Y** are input and target for model training
-- **x** is input for prediction/sensitivity, or start points for optimization/inverse forward
-- **y** is result of operation, or target in inverse forward 
+- **x** is input to prediction/sensitivity, or start points for optimization/inverse forward
+- **y** as return value is result of prediction or final optimum; as parameter it is target of inverse forward 
 - **OPT** is a dictionary with training options, see classes _Black_ and _LightGray_
-        
         
 The top-level class inheritance is shown in [Fig. 1](#figure-1--class-dependency-on-operation-level).
 
@@ -88,9 +79,7 @@ The above mentioned operations operate on instances of children of the _Model_ c
 ##### Figure 2: Arguments of the operation classes
 <br>
 
-_Operation_ is a convenience class proving a unified access to all operations (_Forward, Sensitivity, Minimum, Maximum, Inverse_), see 
-[Fig. 3](#figure-3-convenience-class-operation). All operations return a 2-tuple of the 2D arrays (_x_, _y_)
-
+_Operation_ is a convenience class proving a unified access to all operations (_Forward, Sensitivity, Minimum, Maximum, Inverse_), see [Fig. 3](#figure-3-convenience-class-operation). All operations return a 2-tuple of the 2D arrays (_x_, _y_)
 
               Base
                 ^
@@ -108,7 +97,6 @@ _Operation_ is a convenience class proving a unified access to all operations (_
 
 - The classes _White_, _LightGray_, _MediumGray_, _DarkGray_ and _Black_ are children of class _Model_, see  [Fig. 4](#figure-4-inheritance-of-model-classes). Class _Black_ is an aggregate of the classes  _MediumGray_ and _DarkGray_.  Class _Neural_ is an aggregate of class _Black_. 
 
-  
                 Base
                   ^
                   |
@@ -131,7 +119,6 @@ _Operation_ is a convenience class proving a unified access to all operations (_
 #### Figure 4: Inheritance of _Model_ classes
 <br>
 
-  
 - Class _Model_ provides the methods _train_(_X_, _Y_), _predict_(_x_), 
   _error_(_X_, _Y_) and employs the theoretical model _f_. &nbsp;&nbsp; _X_, _Y_ and _x_ are 2D arrays. 
   
@@ -237,7 +224,6 @@ Create operation, assign instance of _Model_ or function _f_(_x_) with model col
     x, y = Sensitivity(f=f, color=color)(X=X, Y=Y, ranges=[(0,1), (2,3)], grid=5)
     x, y = Sensitivity(f=f, color=color)(          ranges=[(0,1), (2,3)], grid=5)
     
-
 <div align="right"><a href="Home">Home</a></div> 
 
 
