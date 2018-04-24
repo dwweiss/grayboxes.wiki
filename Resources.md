@@ -1,7 +1,7 @@
 #### Installation
-- [Installation of Linux system with Python IDE and required libraries](https://github.com/dwweiss/grayBoxes/blob/master/doc/installation/installation.md#installation-proposal)
-- [Optional Anaconda packages](https://www.anaconda.com/download/)
-- [Optional Canopy packages](https://store.enthought.com/downloads/)
+- [Installation of Linux](https://github.com/dwweiss/grayBoxes/blob/master/doc/installation/installation.md#installation-proposal)  with Python IDE and required libraries
+- Optional packages [[Anaconda]](https://www.anaconda.com/download/)
+  [[Canopy]](https://store.enthought.com/downloads/)
 
 <!--
 #### Parallelization
@@ -12,8 +12,8 @@
 
 #### Neural Network
 - [NeuroLab](https://code.google.com/archive/p/neurolab/)
-- [Keras - Deep Learning](https://keras.io/)
-- [TensorFlow (Google)](https://www.tensorflow.org/install/)
+- [Keras](https://keras.io) - Deep Learning
+- [TensorFlow](https://www.tensorflow.org/install/) (Google)
 
 
 <!-- 
@@ -31,9 +31,10 @@
 
 
 #### Wiki
-- Markdown [[general]](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- Markdown [[online editor]](https://stackedit.io)
+           [[general]](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
            [[tables]](https://www.tablesgenerator.com/markdown_tables)
-           [[online editor]](https://stackedit.io)
+           
 
 - Html [[general]](https://www.w3schools.com/html/default.asp)
    [[special characters]](http://www.htmlhelp.com/reference/html40/entities/symbols.html)
