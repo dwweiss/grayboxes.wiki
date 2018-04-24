@@ -1,7 +1,10 @@
 ### Content
-- [1. Core](#1-core)
-  - [1.1. Models](#11-models)
-  - [1.2. Operations](#12-operations)
+
+  - [Operations](#operations)
+  - [Models](#models)
+  - [Summary of operations](#summary-of-operations)
+  - [Examples](#examples)
+
 <!--
 - [2. Properties and matter](#2-properties-and-matter)
   - [2.1. Class Parameter](#21-class-parameter)
@@ -10,91 +13,235 @@
 -->
 ***
 
-### 1. Core
+This section gives an overview of the core structure and is structured into the operations _Forward_, _Sensitivity_, 
+  _Minimum_, _Maximum_ and _Inverse_, two options for model assignment and a summary of all operation options.
 
-An overwiew of the core class dependency is given in [Fig. 1.1](#figure-11--class-dependency). All modules contain test code.
+### Operations
 
-- Module _plotArrays_ in the _grayboxes_ main path is only required for executing the examples implemented in the test part of the modules. 
+The library _grayBoxes_ provides five top-level operations:
 
-- The functionality for parallel execution of method _Model.predict()_ is isolated in module _parallel_. 
+1. _Forward_()
+2. _Sensitivity_()
+3. _Minimum_()
+4. _Maximum_()
+5. _Inverse_()
 
-- _Operation_ is a convenience class for calling the operations implemented in _Forward_, _Sensitivity_, _Optimum_ and _Inverse_ in a unified way, see [Fig. 1.2](#figure-12--class-dependency)
+All operations have a similar syntax and can be written as one-liners, e.g.: 
 
+    x, y = Inverse(color='white', f=lambda x:[x[0]+x[1]])(x=[[2, 3]], y=[1])
+        
+The following terminology should be used in the following:
+        
+- **OPERATION** is a top level operation out of { _Forward, Sensitivity, Minimum, Maximum, Inverse_ }
+- **MODEL** is an instance of a child class of _Model_, e.g. class _Black_
+- **COLOR** is a string indicating the model color, e.g. 'darkGray'
+- **F** a method or an external function (without _self_-attribute), e.g.  _def_ **f**(_x_)
+- **X** and **Y** are input and target for model training
+- **x** is input for prediction/sensitivity, or start points for optimization/inverse forward
+- **y** is result of operation, or target in inverse forward 
+- **OPT** is a dictionary with training options, see classes _Black_ and _LightGray_
+        
+        
+The top-level class inheritance is shown in [Fig. 1](#figure-1--class-dependency-on-operation-level).
+
+               Base
+                 ^ 
+                 |                                            
+              Forward   <==aggregation==  White, LightGray,                               
+              ^     ^                     MediumGray, DarkGray, Black
+              |     |                                                    
+     Sensitivity   Minimum            
+                   ^     ^          
+                   |     |
+              Maximum   Inverse
+    
+###### Figure 1:  Class dependency on operation level 
 <br>
 
-#### 1.1. Models
+The above mentioned operations operate on instances of children of the _Model_ class. Such models provide model training, evaluation and prediction for multiple data points. There are two options for model definition:
 
-    Models: (Implementation of white boxes, see Model.predict and Model.f)
-    --------------------------------------------------------------------------
+1. Assigning an instance of a class derived from _Model_ (e.g. _DarkGray_) to the constructor of an operation class (e.g. _Forward_). The construction the model class requires the reference to a method _f(self, x)_ with _self_-attribute,  or to an external function _f(x)_.
+
+       def f(x): return (x[0] + x[1])
+       model = DarkGray(f=f)
+       operation = Forward(model=model)
+       x, y = operation(x=[[2, 3], [3, 4], [5, 6]])
+
+2. Assigning a model color (e.g. 'darkGray') and a method/function _f_(_x_). 
+
+       def f(x): return (x[0] + x[1])
+       operation = Forward(color='darkGray', f=f)
+       x, y = operation(x=[[2, 3], [3, 4], [5, 6]])
+
+[Fig. 2](#figure-2-arguments-of-the-operation-classes) shows the arguments of these two options. The assigment of the optional _trainer_ argument is indicated by the dashed line. This argument overwrites the _train_() function of the model.
+        
+                       OPERATION
+                           |
+                 --------------------- 
+                |                     :
+           ----------                 :
+          |          |                :
+          |       --------            :
+          |      |        |           :    
+        MODEL  COLOR + FUNCTION  TRAINER (optional)
+
+##### Figure 2: Arguments of the operation classes
+<br>
+
+_Operation_ is a convenience class proving a unified access to all operations (_Forward, Sensitivity, Minimum, Maximum, Inverse_), see 
+[Fig. 3](#figure-3-convenience-class-operation). All operations return a 2-tuple of the 2D arrays (_x_, _y_)
+
 
               Base
                 ^
                 |
-              Loop
-                ^
-                |
-              Move   <==aggregation== xyz
+           ===========
+          | Operation | <==aggregation== Forward, Sensitivity,  
+           ===========                   Minimum, Maximum, Inverse
+           
+##### Figure 3: Convenience class _Operation_
 
-
-    Models: (Model and White, LightGray, MediumGray, DarkGray, Black)
-    --------------------------------------------------------------------------        
-
-             Base
-               ^
-               |
-             Model
-               ^
-               |
-      +--------+----------+----------+-----------+
-      |        |          |          |           |
-    -----  ---------      |          |         =====
-    White  LightGray      |          |         Black   <==aggregation=== Neural
-    -----  ---------      |          |         =====
-                          |       --------
-                          |       DarkGray   <==aggregation=== Black
-                          |       --------
-                      ----------
-                      MediumGray   <==aggregation=== Black
-                      ----------
-
-###### Figure 1.1 : Class dependency 
-
-***
 <div align="right"><a href="Home">Home</a></div> 
 
 
-#### 1.2. Operations
+### Models
 
-    Operations: (Forward, Sensitivity, Optimum, Inverse)
-    --------------------------------------------------------------------------
+- The classes _White_, _LightGray_, _MediumGray_, _DarkGray_ and _Black_ are children of class _Model_, see  [Fig. 4](#figure-4-inheritance-of-model-classes). Class _Black_ is an aggregate of the classes  _MediumGray_ and _DarkGray_.  Class _Neural_ is an aggregate of class _Black_. 
 
-              Base
-                ^
-                |                      
-             Forward  <==aggregation== White, LightGr, MediumGr, DarkGr, Black
-              ^   ^                     
-              |   |
-    Sensitivity   Optimum
-                     ^
-                     |
-                  Inverse
+  
+                Base
+                  ^
+                  |
+                Model
+                  ^
+                  |
+        --------------------------------------------
+        ^         ^         ^          ^           ^ 
+        |         |         |          |           |
+      -----   ---------     |          |         -----
+      White   LightGray     |          |         Black   <==aggregation== Neural
+      -----   ---------     |          |         -----
+                            |       --------
+                            |       DarkGray   <==aggregation== Black
+                            |       --------
+                        ----------
+                        MediumGray   <==aggregation== Black
+                        ----------
+                      
+#### Figure 4: Inheritance of _Model_ classes
+<br>
 
+  
+- Class _Model_ provides the methods _train_(_X_, _Y_), _predict_(_x_), 
+  _error_(_X_, _Y_) and employs the theoretical model _f_. &nbsp;&nbsp; _X_, _Y_ and _x_ are 2D arrays. 
+  
+- Class _Model_ sets a method or function _f_. _f_ computes a single data point from the theoretical model _y=f(x)_.  &nbsp;&nbsp;_x_ and _y_ are 1D arrays.
+   
+- Classes _Base_, _Loop_ and _Move_ provide service for implementation of  _f_. They can create complex object structures which can coexist in space, time or abstract contexts. _f_ can be non-linear, transient and/or distributed, see [model distribution](A.-Model-distribution).
 
-    Convenience class:
-    --------------------------------------------------------------------------
-              Base
+               Base
                 ^
                 |
-            =========
-            Operation  <==aggregation== Forward, Sensitivity, Optimum, Inverse
-            =========
+               Loop
+                ^
+                |
+               Move   <==aggregation== xyz
+              
+#### Figure 5: Implementation of theoretical model y=f(x) for single data point
+<br>
 
-###### Figure 1.2 : Class dependency
+- Instead of passing _x_-arrays to an operation, the operation input can be generated by passing _ranges_, _shape_ and _n_-attributes to the operation, e.g.:
+  
+      def f(x): 
+          return (x[0] + x[1])
+
+      x, y = Inverse(color='white', f=f)(ranges=[(0,1),(2,5)], n=[2,3])
+      x, y = Forward(color='white', f=f)(ranges=[(0,1),(2,5)], rand=8)
+
+- Training data are passed via the attributes _X_ and _Y_. Alternatively, a 2-tuple _XY_ = (_X_, _Y_) can be passed, e.g.:
+
+      def f(x): 
+          return (x[0] + x[1])
+      X = [[2, 3], [3, 4], [5, 6]]
+      Y = [[2], [3], [6]]
+      x = [[2.1, 3.2]]  
+          
+                   model       theoretical  training  prediction
+                color|                  |    |    |    |
+                     v                  v    v    v    v
+      x, y = Forward(color='lightGray', f=f)(X=X, Y=Y, x=x)
+      x, y = Forward(color='lightGray', f=f)(XY=(X,Y), x=x)
+
+<div align="right"><a href="Home">Home</a></div> 
+
+     
+### Summary of operations
+ 
+Create operation, assign instance of _Model_ or function _f_(_x_) with model color:
+
+    op = OPERATION(model=MODEL) or
+    op = OPERATION(color=COLOR, f=F)
+  ***
+ Model training (excluding instances of class _White_)
+  
+    kwargs = {'key0': val0, 'key1': val1, ..}
+    norm = op(X=X, Y=Y, **kwargs) or 
+    norm = op(XY=(X, Y), **kwargs) 
+ ***     
+  Operation (prediction or optimization) on created model:
+  
+    x, y = op(x=x, y=y)
+ ***       
+ Compact form of creation, training and operation (excluding class _White_)
+  
+    x, y = OPERATION(model=MODEL, f=F, X=X, Y=Y, x=x, y=y, **kwargs)
+    x, y = OPERATION(color=COLOR,      X=X, Y=Y, x=x, y=y, **kwargs)
+ ***
+ Compact form of creation and operation (only class _White_)
+
+    x, y = OPERATION(model=MODEL, f=F, x=x, y=y, **kwargs)
+    x, y = OPERATION(color=COLOR,      x=x, y=y, **kwargs)
+***        
+Examples:
+   
+    def f(x): 
+        y0 = x[0] + x[1]
+        return [y0]
+
+    model=LightGray(f=f)
+
+    X = [[x00, x01], [x10, x11], ..]    # training input
+    Y = [[y0], [y1], ..]                # training target
+    xStart = [[0,1, [2,3]]              # two start points 
+    yInv = [0.5]                        # target of inverse forward
+
+    x, y = Forward(model=model)(     X=X, Y=Y, x=x)
+    x, y = Forward(model=model)(               x=x)
+    x, y = Forward(f=f, color=color)(X=X, Y=Y, x=x)
+    x, y = Forward(f=f, color=color)(          x=x)
+        
+    x, y = Minimum(model=model)(     X=X, Y=Y, x=xStart)
+    x, y = Minimum(model=model)(               x=xStart)
+    x, y = Minimum(f=f, color=color)(X=X, Y=Y, x=xStart)
+    x, y = Minimum(f=f, color=color)(          x=xStart)
+        
+    x, y = Inverse(model=model)(     X=X, Y=Y, x=xStart, y=yInv)
+    x, y = Inverse(model=model)(               x=xStart, y=yInv)
+    x, y = Inverse(f=f, color=color)(X=X, Y=Y, x=xStart, y=yInv)
+    x, y = Inverse(f=f, color=color)(          x=xStart, y=yInv)
+        
+    x, y = Sensitivity(model=model)(     X=X, Y=Y, ranges=[(0,1), (2,3)], grid=5) 
+    x, y = Sensitivity(model=model)(               ranges=[(0,1), (2,3)], grid=5)
+    x, y = Sensitivity(f=f, color=color)(X=X, Y=Y, ranges=[(0,1), (2,3)], grid=5)
+    x, y = Sensitivity(f=f, color=color)(          ranges=[(0,1), (2,3)], grid=5)
+    
+
+<div align="right"><a href="Home">Home</a></div> 
+
+
 
 
 <!-- -------------------------
-
-<br>
 
 ### 2 Properties and matter
 
@@ -163,6 +310,7 @@ Property value as function of temperature, pressure etc.
                                         Liquid, Gas and Mixture) 
 
 ###### Figure 3 : Class dependency
-------------------------------------- -->
 
-<div align="right"><a href="Home">Home</a></div> 
+<div align="right"><a href="Home">Home</a></div>
+
+--> 
