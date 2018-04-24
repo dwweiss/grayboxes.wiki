@@ -33,6 +33,8 @@
 #### Wiki
 - Markdown [[general]](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
            [[tables]](https://www.tablesgenerator.com/markdown_tables)
+           [[online editor]](https://stackedit.io)
+
 - Html [[general]](https://www.w3schools.com/html/default.asp)
    [[special characters]](http://www.htmlhelp.com/reference/html40/entities/symbols.html)
 
