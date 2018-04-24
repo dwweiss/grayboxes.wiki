@@ -49,6 +49,19 @@ The top-level class inheritance is shown in [Fig. 1](#figure-1--class-dependency
 ###### Figure 1:  Class dependency on operation level 
 <br>
 
+|Operation <br> class|Returned _x_|Returned _y_|Parameter _x_| Parameter _y_|_ranges_|_shape_|_n_|           
+|:--|:--|:--|:--|:--:|:--:|:--:|:--:|
+| | 1D or 2D array| 1D or 2D array| 2D array| 1D array|1D array of <br> min/max pairs|string|1D array <br>of int|
+| | 
+|_Forward_     | copy of <br> parameter _x_ (2D)| predicted _y_(_x_) (2D) | multiple <br> input parameters | - | &#x2714; | &#x2714; | &#x2714; | 
+|_Sensitivity_ | reference <br> point _x_<sub>ref</sub> (1D)| gradient _dy(x)_/_dx_ (2D)| multiple <br>input parameters| - | &#x2714; | &#x2714; | &#x2714; | 
+|_Minimum_|_x_<sub>min</sub> at optimal <br> _y_<sub>min</sub> (1D)|optimal _y_<sub>min</sub> (1D)| multiple <br>initial points | - | &#x2714; | &#x2714; | &#x2714; | 
+|_Maximum_|_x_<sub>max</sub> at optimal <br> _y_<sub>max</sub> (1D)|optimal _y_<sub>max</sub> (1D)| multiple <br>initial points | - | &#x2714; | &#x2714; | &#x2714; | 
+|_Inverse_|_x_<sub>inv</sub> at optimal <br> _y_<sub>inv</sub> (1D)|optimal _y_<sub>inv</sub> (1D)| multiple <br>initial points | target _y_<sub>inv</sub>| &#x2714; | &#x2714; | &#x2714; |
+
+###### Table 1: Features of operation classes
+<br>
+
 The above mentioned operations operate on instances of children of the _Model_ class. Such models provide model training, evaluation and prediction for multiple data points. There are two options for model definition:
 
 1. Assigning an instance of a class derived from _Model_ (e.g. _DarkGray_) to the constructor of an operation class (e.g. _Forward_). The construction the model class requires the reference to a method _f(self, x)_ with _self_-attribute,  or to an external function _f(x)_.
@@ -117,6 +130,17 @@ _Operation_ is a convenience class proving a unified access to all operations (_
                         ----------
                       
 #### Figure 4: Inheritance of _Model_ classes
+<br>
+
+|Model <br> class| Model color <br>| Needs theoretical <br> model | Needs training <br> data| Aggregation <br> of classes|           
+|:-----------|:---|:--------------:|:--------:|:--------| 
+|_White_     | 'white' | &#x2714;          |          |          | 
+|_LightGray_ | 'light' | &#x2714;          | &#x2714; |          |
+|_MediumGray_| 'medium' <br>'medium-local1' <br> 'medium-global1' <br> 'medium-global2' | &#x2714; | &#x2714; | _Black_  |
+|_DarkGray_  | 'dark'  | &#x2714;          | &#x2714; | _Black_  |
+|_Black_     | 'black' |                   | &#x2714; | _Neural_ |
+
+###### Table 2: Features of model classes
 <br>
 
 - Class _Model_ provides the methods _train_(_X_, _Y_), _predict_(_x_), 
