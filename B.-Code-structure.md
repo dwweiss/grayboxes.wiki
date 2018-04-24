@@ -49,15 +49,14 @@ The top-level class inheritance is shown in [Fig. 1](#figure-1--class-dependency
 ###### Figure 1:  Class dependency on operation level 
 <br>
 
-|Operation <br> class|Retur-<br>ned _x_|Retur-<br>ned _y_|Para-<br>meter _x_| Para-<br>meter _y_|_ranges_|_shape_|_n_|           
-|:--|:--|:--|:--|:--:|:--:|:--:|:--:|
-| | 1D or 2D array| 1D or 2D array| 2D array| 1D array|1D array of <br> min/max pairs|string|1D array <br>of int|
-| | 
-|_Forward_     | copy of <br> parameter _x_ (2D)| predicted _y_(_x_) (2D) | multiple <br> input parameters | - | &#x2714; | &#x2714; | &#x2714; | 
-|_Sensitivity_ | reference <br> point _x_<sub>ref</sub> (1D)| gradient _dy(x)_/_dx_ (2D)| multiple <br>input parameters| - | &#x2714; | &#x2714; | &#x2714; | 
-|_Minimum_|_x_<sub>min</sub> at optimal <br> _y_<sub>min</sub> (1D)|optimal _y_<sub>min</sub> (1D)| multiple <br>initial points | - | &#x2714; | &#x2714; | &#x2714; | 
-|_Maximum_|_x_<sub>max</sub> at optimal <br> _y_<sub>max</sub> (1D)|optimal _y_<sub>max</sub> (1D)| multiple <br>initial points | - | &#x2714; | &#x2714; | &#x2714; | 
-|_Inverse_|_x_<sub>inv</sub> at optimal <br> _y_<sub>inv</sub> (1D)|optimal _y_<sub>inv</sub> (1D)| multiple <br>initial points | target _y_<sub>inv</sub>| &#x2714; | &#x2714; | &#x2714; |
+|Operation <br> class|Retur-<br>ned _x_|Retur-<br>ned _y_|Para-<br>meter _x_| Para-<br>meter _y_|_ranges_ <br>_shape_ <br> _n_|           
+|:--|:--|:--|:--|:--:|:--:|
+| | 1D or 2D array| 1D or 2D array| 2D array| 1D array|1D array of min/max pairs <br> string <br> 1D array of int| 
+|_Forward_     | copy of <br> parameter _x_ (2D)| predicted _y_(_x_) (2D) | multiple <br> input parameters | - | &#x2714;| 
+|_Sensitivity_ | reference <br> point _x_<sub>ref</sub> (1D)| gradient _dy(x)_/_dx_ (2D)| multiple <br>input parameters| - | &#x2714;| 
+|_Minimum_|_x_<sub>min</sub> at optimal <br> _y_<sub>min</sub> (1D)|optimal _y_<sub>min</sub> (1D)| multiple <br>initial points | - | &#x2714; | 
+|_Maximum_|_x_<sub>max</sub> at optimal <br> _y_<sub>max</sub> (1D)|optimal _y_<sub>max</sub> (1D)| multiple <br>initial points | - | &#x2714; | 
+|_Inverse_|_x_<sub>inv</sub> at optimal <br> _y_<sub>inv</sub> (1D)|optimal _y_<sub>inv</sub> (1D)| multiple <br>initial points | target _y_<sub>inv</sub>| &#x2714; |
 
 ###### Table 1: Features of operation classes
 <br>
