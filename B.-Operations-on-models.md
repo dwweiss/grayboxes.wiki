@@ -91,7 +91,7 @@ The above mentioned operations operate on instances of children of the _Model_ c
 ##### Figure 2: Arguments of the operation classes
 <br>
 
-_Operation_ is a convenience class proving a unified access to all operations (_Forward, Sensitivity, Minimum, Maximum, Inverse_), see [Fig. 3](#figure-3-convenience-class-operation). All operations return a 2-tuple of the 2D arrays (_x_, _y_)
+_Operation_ is a convenience class proving a unified access to all operations (_Forward, Sensitivity, Minimum, Maximum, Inverse_), see [Fig. 3](#figure-3-convenience-class-operation). All operations return a 2-tuple of the 2D arrays (_x_, _y_).
 
               Base
                 ^
