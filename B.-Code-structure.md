@@ -49,7 +49,7 @@ The top-level class inheritance is shown in [Fig. 1](#figure-1--class-dependency
 ###### Figure 1:  Class dependency on operation level 
 <br>
 
-|Operation <br> class|Returned _x_|Returned _y_|Para-<br>meter _x_| Para-<br>meter _y_|_ranges_|_shape_|_n_|           
+|Operation <br> class|Retur-<br>ned _x_|Retur-<br>ned _y_|Para-<br>meter _x_| Para-<br>meter _y_|_ranges_|_shape_|_n_|           
 |:--|:--|:--|:--|:--:|:--:|:--:|:--:|
 | | 1D or 2D array| 1D or 2D array| 2D array| 1D array|1D array of <br> min/max pairs|string|1D array <br>of int|
 | | 
