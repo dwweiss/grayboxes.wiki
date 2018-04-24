@@ -9,7 +9,7 @@
 ### 1. Recursive call of control loop
        
 All models except purely empirical ones are based on theoretical submodels.
-The parent class of white box models is class _Theoretical_. Building complexer 
+The parent class of white box models is class _Model_. Building complexer 
 models is supported by implementation of submodels on distributed subdomains.
 
 They are organized in overlapping trees with unique keys. The concept of
@@ -17,7 +17,7 @@ conservative leader-follower relationships (authoritarian) is extended by
 leader-cooperator relationships (partnership). The differentiation into
 leader-follower and leader-cooperator relationships allows the creation of
 complex object structures which can coexist in space, time or abstract
-contexts, [Fig. 1](#figure-1--subdomains-on-classic-tree-structure-extended-by-cooperators)
+contexts, [Fig. 1](#figure-1--subdomains-on-classic-tree-structure-extended-by-cooperators).
 The preprocesses, tasks and postprocesses on all subdomains are called 
 recursively starting with the _root_() subdomain. The code execution 
 sequence is shown in [Fig. 2](#figure-2--code-excution-sequence-of-root).
