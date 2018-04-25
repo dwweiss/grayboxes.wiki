@@ -5,8 +5,7 @@
   - [Summary of operations](#summary-of-operations)
   - [Examples](#examples)
 ***
-This section gives an overview of the core of the library. It is structured into operations (_Forward_, _Sensitivity_, 
-  _Minimum_, _Maximum_ and _Inverse_), two options for model assignment and a summary of the operation options.
+This section gives an overview of operations on models. It is structured into differentiation of the operations (_Forward_, _Sensitivity_, _Minimum_, _Maximum_ and _Inverse_), the options for model assignment and a summary of the operation options.
 
 ### Operations
 
@@ -27,7 +26,7 @@ The following terminology is used in the following:
 - **OPERATION** is a top level operation out of { _Forward, Sensitivity, Minimum, Maximum, Inverse_ }
 - **MODEL** is an instance of a child class of _Model_, e.g. class _Black_
 - **COLOR** is a string indicating the model color, e.g. 'darkGray'
-- **F** a method _def_ **f**(_self, x_) or an external function **f**(_x_)  
+- **F** a method **f**(_self, x_) or an external function **f**(_x_)  
 - **X** and **Y** are input and target for model training
 - **x** is input to prediction/sensitivity, or start points for optimization/inverse forward
 - **y** is returned prediction result or final optimum, or it is target in inverse forward 
@@ -71,13 +70,13 @@ The above mentioned operations operate on instances of children of the _Model_ c
        operation = Forward(model=model)
        x, y = operation(x=[[2, 3], [3, 4], [5, 6]])
 
-2. Assigning a model color (e.g. 'darkGray') and a method/function (_f_(_self, x_) or _f_(_x_)). 
+2. Assigning a model color (e.g. 'darkGray'), and a method _f_(_self, x_) or function _f_(_x_). 
 
        def f(x): return (x[0] + x[1])
        operation = Forward(color='darkGray', f=f)
        x, y = operation(x=[[2, 3], [3, 4], [5, 6]])
 
-[Fig. 2](#figure-2-arguments-of-the-operation-classes) shows the arguments of these two options. The assigment of the optional _trainer_ argument is indicated by the dashed line. This argument can overwrite the _train_() function if an alternative _train_() method should be employed.
+[Fig. 2](#figure-2-arguments-of-the-operation-classes) shows the arguments of these two options. The assigment of the optional _trainer_ argument is indicated by the dashed line. This argument can overwrite the _train_() function if an alternative training should be employed.
         
                        OPERATION
                            |
@@ -146,7 +145,7 @@ _Operation_ is a convenience class proving a unified access to all operations (_
 - Class _Model_ provides the methods _train_(_X_, _Y_), _predict_(_x_), 
   _error_(_X_, _Y_) and employs the theoretical model _f_. &nbsp;&nbsp; _X_, _Y_ and _x_ are 2D arrays. 
   
-- Class _Model_ sets a method or function _f_. It computes a single data point from the theoretical model _y=f(x)_.  &nbsp;&nbsp;_x_ and _y_ are 1D arrays.
+- Class _Model_ can set a method or function _f_. It computes a single data point from the theoretical model _y=f(x)_.  &nbsp;&nbsp;_x_ and _y_ are 1D arrays.
    
 - Classes _Base_, _Loop_ and _Move_ provide service for implementation of the theoretical model _f_. They can be used for creation of complex object structures which can coexist in space, time or abstract contexts. _f_ can be non-linear, transient and/or distributed, see [model distribution](A.-Model-distribution).
 
