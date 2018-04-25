@@ -49,15 +49,15 @@ The class inheritance on operation level is shown in [Fig. 1](#figure-1--class-i
 ###### Figure 1:  Class inheritance on operation level 
 <br>
 
-|Operation <br> class|Returned _x_|Returned _y_|Parameter _x_| Parameter _y_|_ranges_, <br>_shape_, <br> _n_|           
+|Operation <br> class|Returned _x_|Returned _y_|Parameter _x_| Parameter _y_|_ranges_, _shape_, _n_|           
 |:--|:--|:--|:--|:--|:--|
-| | 1D or 2D array| 1D or 2D array| 2D array| 1D array|list of min/max pairs, <br> string, <br> list of int| 
+| | 1D or 2D array| 1D or 2D array| 2D array| 1D array|list of pairs, string, list| 
 |              | | | | | |
-|_Forward_     | copy of <br> parameter _x_ (2D)| predicted _y_(_x_) (2D) | multiple <br> input parameters | - | &#x2714;| 
-|_Sensitivity_ | reference <br> point _x_<sub>ref</sub> (1D)| gradient _dy(x)_/_dx_ (2D)| multiple <br>input parameters| - | &#x2714;| 
-|_Minimum_     |_x_<sub>min</sub> at optimal <br> _y_<sub>min</sub> (1D)|optimal _y_<sub>min</sub> (1D)| multiple <br>start points | - | &#x2714; | 
-|_Maximum_     |_x_<sub>max</sub> at optimal <br> _y_<sub>max</sub> (1D)|optimal _y_<sub>max</sub> (1D)| multiple <br>start points | - | &#x2714; | 
-|_Inverse_     |_x_<sub>inv</sub> at optimal <br> _y_<sub>inv</sub> (1D)|optimal _y_<sub>inv</sub> (1D)| multiple <br>start points | target _y_<sub>inv</sub>| &#x2714; |
+|_Forward_     | copy of <br> parameter _x_ (2D)| predicted _y_(_x_) (2D) | multiple <br> input parameters | - | &#x2714; &nbsp;&nbsp;&nbsp;   &#x2714; &nbsp;&nbsp;&nbsp;  &#x2714;| 
+|_Sensitivity_ | reference <br> point _x_<sub>ref</sub> (1D)| gradient _dy(x)_/_dx_ (2D)| multiple <br>input parameters| - | &#x2714;&nbsp;&nbsp;&nbsp;   &#x2714; &nbsp;&nbsp;&nbsp;  &#x2714;| 
+|_Minimum_     |_x_<sub>min</sub> at optimum (1D)|optimal _y_<sub>min</sub> (1D)| multiple <br>start points | - | &#x2714;&nbsp;&nbsp;&nbsp;   &#x2714; &nbsp;&nbsp;&nbsp;  &#x2714; | 
+|_Maximum_     |_x_<sub>max</sub> at optimum (1D)|optimal _y_<sub>max</sub> (1D)| multiple <br>start points | - | &#x2714;&nbsp;&nbsp;&nbsp;   &#x2714; &nbsp;&nbsp;&nbsp;  &#x2714; | 
+|_Inverse_     |_x_<sub>inv</sub> at optimum (1D)|optimal _y_<sub>inv</sub> (1D)| multiple <br>start points | target _y_<sub>inv</sub>| &#x2714;&nbsp;&nbsp;&nbsp;   &#x2714; &nbsp;&nbsp;&nbsp;  &#x2714; |
 
 ###### Table 1: Input and output of operation classes
 <br>
