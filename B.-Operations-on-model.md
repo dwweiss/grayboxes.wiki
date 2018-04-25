@@ -5,17 +5,23 @@
   - [Summary of operations](#summary-of-operations)
   - [Examples](#examples)
 ***
-This section gives an overview of operations on models. It is structured into differentiation of the operations (_Forward_, _Sensitivity_, _Minimum_, _Maximum_ and _Inverse_), the options for model assignment and a summary of the operation options.
+This section gives an overview of operations on models. It is structured into differentiation of the operations 
+   ([_Forward_](https://github.com/dwweiss/grayBoxes/tree/master/src/Forward.py),
+[_Sensitivity_](https://github.com/dwweiss/grayBoxes/tree/master/src/Sensitivity.py),
+    [_Minimum_](https://github.com/dwweiss/grayBoxes/tree/master/src/Minimum.py),
+    [_Maximum_](https://github.com/dwweiss/grayBoxes/tree/master/src/Maximum.py),
+    [_Inverse_](https://github.com/dwweiss/grayBoxes/tree/master/src/Inverse.py)),
+the options for model assignment and a summary of the operation options.
 
 ### Operations
 
 The library _grayBoxes_ provides five top-level operations:
 
-1. _Forward_()
-2. _Sensitivity_()
-3. _Minimum_()
-4. _Maximum_()
-5. _Inverse_()
+1. [_Forward_](https://github.com/dwweiss/grayBoxes/tree/master/src/Forward.py)
+2. [_Sensitivity_](https://github.com/dwweiss/grayBoxes/tree/master/src/Sensitivity.py)
+3. [_Minimum_](https://github.com/dwweiss/grayBoxes/tree/master/src/Minimum.py)
+4. [_Maximum_](https://github.com/dwweiss/grayBoxes/tree/master/src/Maximum.py)
+5. [_Inverse_](https://github.com/dwweiss/grayBoxes/tree/master/src/Inverse.py)
 
 All operations have a similar syntax and can be written as one-liners, e.g.: 
 
@@ -30,7 +36,8 @@ The following terminology is used in the following:
 - **X** and **Y** are input and target for model training
 - **x** is input to prediction/sensitivity, or start points for optimization/inverse forward
 - **y** is returned prediction result or final optimum, or it is target in inverse forward 
-- **OPT** is a dictionary with training options, see classes _Black_ and _LightGray_
+- **OPT** is a dictionary with training options, see classes
+   [_Black_](https://github.com/dwweiss/grayBoxes/tree/master/src/Black.py) and [_LightGray_](https://github.com/dwweiss/grayBoxes/tree/master/src/LightGray.py)
         
 The class inheritance on operation level is shown in [Fig. 1](#figure-1--class-inheritance-on-operation-level).  The input and output of the operations are summarized in [Tab. 1](#table-1-input-and-output-of-operation-classes).
 
