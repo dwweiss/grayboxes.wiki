@@ -30,7 +30,7 @@ All operations have a similar syntax and can be written as one-liners, e.g.:
 The following terminology is used in the following:
         
 - **OPERATION** is a top level operation out of { _Forward, Sensitivity, Minimum, Maximum, Inverse_ }
-- **MODEL** is an instance of a child class of _Model_, e.g. class _Black_
+- **MODEL** is an instance of a child class of [_Model_](https://github.com/dwweiss/grayBoxes/tree/master/src/Model.py), e.g. class [_Black_](https://github.com/dwweiss/grayBoxes/tree/master/src/Black.py)
 - **COLOR** is a string indicating the model color, e.g. 'darkGray'
 - **F** a method **f**(_self, x_) or an external function **f**(_x_)  
 - **X** and **Y** are input and target for model training
@@ -68,9 +68,9 @@ The class inheritance on operation level is shown in [Fig. 1](#figure-1--class-i
 ###### Table 1: Input and output of operation classes
 <br>
 
-The above mentioned operations operate on instances of children of the _Model_ class. These models provide model training, evaluation and prediction for multiple data points. There are two options for model definition:
+The above mentioned operations operate on instances of children of the [_Model_](https://github.com/dwweiss/grayBoxes/tree/master/src/Model.py) class. These models provide model training, evaluation and prediction for multiple data points. There are two options for model definition:
 
-1. Assigning an instance of a class derived from _Model_ (e.g. _DarkGray_) to the constructor of an operation class (e.g. _Forward_). The construction the model class requires the reference to a method _f_(_self, x_) with _self_-attribute,  or to an external function _f_(_x_).
+1. Assigning an instance of a class derived from [_Model_](https://github.com/dwweiss/grayBoxes/tree/master/src/Model.py) (e.g. _DarkGray_) to the constructor of an operation class (e.g. [_Forward_](https://github.com/dwweiss/grayBoxes/tree/master/src/Forward.py)). The construction the model class requires the reference to a method _f_(_self, x_) with _self_-attribute,  or to an external function _f_(_x_).
 
        def f(x): return (x[0] + x[1])
        model = DarkGray(f=f)
@@ -98,7 +98,7 @@ The above mentioned operations operate on instances of children of the _Model_ c
 ##### Figure 2: Arguments of the operation classes
 <br>
 
-_Operation_ is a convenience class proving a unified access to all operations (_Forward, Sensitivity, Minimum, Maximum, Inverse_), see [Fig. 3](#figure-3-convenience-class-operation). All operations return a 2-tuple of arrays of float (_x_, _y_) according to the third column of [Tab. 1]()
+[_Operation_](https://github.com/dwweiss/grayBoxes/tree/master/src/Operation.py) is a convenience class proving a unified access to all operations ([_Forward_](https://github.com/dwweiss/grayBoxes/tree/master/src/Forward.py), [_Sensitivity_](https://github.com/dwweiss/grayBoxes/tree/master/src/Sensitivity.py), [_Minimum_](https://github.com/dwweiss/grayBoxes/tree/master/src/Minimum.py), [_Maximum_](https://github.com/dwweiss/grayBoxes/tree/master/src/Maximum.py), [_Inverse_](https://github.com/dwweiss/grayBoxes/tree/master/src/Inverse.py)), see [Fig. 3](#figure-3-convenience-class-operation). All operations return a 2-tuple of arrays of float (_x_, _y_) according to the third column of [Tab. 1]()
 
               Base
                 ^
@@ -114,7 +114,7 @@ _Operation_ is a convenience class proving a unified access to all operations (_
 
 ### Models
 
-- The classes _White_, _LightGray_, _MediumGray_, _DarkGray_ and _Black_ are children of class _Model_, see  [Fig. 4](#figure-4-inheritance-of-model-classes). Class _Black_ is an aggregate of the classes  _MediumGray_ and _DarkGray_.  Class _Neural_ is an aggregate of class _Black_, see [Tab. 2](#table-2-features-of-model-classes)
+- The classes [_White_](https://github.com/dwweiss/grayBoxes/tree/master/src/White.py), [_LightGray_](https://github.com/dwweiss/grayBoxes/tree/master/src/LightGray.py), [_MediumGray_](https://github.com/dwweiss/grayBoxes/tree/master/src/MediumGray.py), [_DarkGray_](https://github.com/dwweiss/grayBoxes/tree/master/src/DarkGray.py) and [_Black_](https://github.com/dwweiss/grayBoxes/tree/master/src/Black.py) are children of class [_Model_](https://github.com/dwweiss/grayBoxes/tree/master/src/Model.py), see  [Fig. 4](#figure-4-inheritance-of-model-classes). Class _Black_ is an aggregate of the classes  _MediumGray_ and _DarkGray_.  Class [_Neural_](https://github.com/dwweiss/grayBoxes/tree/master/src/Neural.py) is an aggregate of class _Black_, see [Tab. 2](#table-2-features-of-model-classes)
 
                 Base
                   ^
@@ -154,7 +154,7 @@ _Operation_ is a convenience class proving a unified access to all operations (_
   
 - Class _Model_ can set a method or function _f_. It computes a single data point from the theoretical model _y=f(x)_.  &nbsp;&nbsp;_x_ and _y_ are 1D arrays.
    
-- Classes _Base_, _Loop_ and _Move_ provide service for implementation of the theoretical model _f_. They can be used for creation of complex object structures which can coexist in space, time or abstract contexts. _f_ can be non-linear, transient and/or distributed, see [model distribution](A.-Model-distribution).
+- Classes [_Base_](https://github.com/dwweiss/grayBoxes/tree/master/src/Base.py), [_Loop_](https://github.com/dwweiss/grayBoxes/tree/master/src/Loop.py) and [_Move_](https://github.com/dwweiss/grayBoxes/tree/master/src/Move.py) provide service for implementation of the theoretical model _f_. They can be used for creation of complex object structures which can coexist in space, time or abstract contexts. _f_ can be non-linear, transient and/or distributed, see [model distribution](A.-Model-distribution).
 
                Base
                 ^
