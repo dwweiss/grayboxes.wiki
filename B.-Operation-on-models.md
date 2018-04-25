@@ -5,8 +5,8 @@
   - [Summary of operations](#summary-of-operations)
   - [Examples](#examples)
 ***
-This section gives an overview of the core structure and is structured into the operations _Forward_, _Sensitivity_, 
-  _Minimum_, _Maximum_ and _Inverse_, two options for model assignment and a summary of all operation options.
+This section gives an overview of the core of the library. It is structured into operations (_Forward_, _Sensitivity_, 
+  _Minimum_, _Maximum_ and _Inverse_), two options for model assignment and a summary of the operation options.
 
 ### Operations
 
@@ -20,20 +20,20 @@ The library _grayBoxes_ provides five top-level operations:
 
 All operations have a similar syntax and can be written as one-liners, e.g.: 
 
-    x, y = Inverse(color='white', f=lambda x:[x[0]+x[1]])(x=[[2, 3]], y=[1])
+    x, y = Inverse(color='white', f=lambda x:(x[0]+x[1]))(x=[(2, 3)], y=[1])
         
-The following terminology should be used in the following:
+The following terminology is used in the following:
         
 - **OPERATION** is a top level operation out of { _Forward, Sensitivity, Minimum, Maximum, Inverse_ }
 - **MODEL** is an instance of a child class of _Model_, e.g. class _Black_
 - **COLOR** is a string indicating the model color, e.g. 'darkGray'
-- **F** a method or an external function (without _self_-attribute), e.g.  _def_ **f**(_x_)
+- **F** a method _def_ **f**(_self, x_) or an external function **f**(_x_)  
 - **X** and **Y** are input and target for model training
 - **x** is input to prediction/sensitivity, or start points for optimization/inverse forward
-- **y** as return value is result of prediction or final optimum; as parameter it is target of inverse forward 
+- **y** is returned prediction result or final optimum, or it is target in inverse forward 
 - **OPT** is a dictionary with training options, see classes _Black_ and _LightGray_
         
-The top-level class inheritance is shown in [Fig. 1](#figure-1--class-inheritance-on-operation-level).  The input and output of the operations classes are summarized in [Tab. 1](#table-1-input-and-output-of-operation-classes).
+The class inheritance on operation level is shown in [Fig. 1](#figure-1--class-inheritance-on-operation-level).  The input and output of the operations are summarized in [Tab. 1](#table-1-input-and-output-of-operation-classes).
 
                Base
                  ^ 
@@ -49,34 +49,35 @@ The top-level class inheritance is shown in [Fig. 1](#figure-1--class-inheritanc
 ###### Figure 1:  Class inheritance on operation level 
 <br>
 
-|Operation <br> class|Retur-<br>ned _x_|Retur-<br>ned _y_|Para-<br>meter _x_| Para-<br>meter _y_|_ranges_, <br>_shape_, <br> _n_|           
+|Operation <br> class|Returned _x_|Returned _y_|Parameter _x_| Parameter _y_|_ranges_, <br>_shape_, <br> _n_|           
 |:--|:--|:--|:--|:--|:--|
-| | 1D or 2D array| 1D or 2D array| 2D array| 1D array|1D array of min/max pairs, <br> string, <br> 1D array of int| 
+| | 1D or 2D array| 1D or 2D array| 2D array| 1D array|list of min/max pairs, <br> string, <br> list of int| 
+|              | | | | | |
 |_Forward_     | copy of <br> parameter _x_ (2D)| predicted _y_(_x_) (2D) | multiple <br> input parameters | - | &#x2714;| 
 |_Sensitivity_ | reference <br> point _x_<sub>ref</sub> (1D)| gradient _dy(x)_/_dx_ (2D)| multiple <br>input parameters| - | &#x2714;| 
-|_Minimum_|_x_<sub>min</sub> at optimal <br> _y_<sub>min</sub> (1D)|optimal _y_<sub>min</sub> (1D)| multiple <br>initial points | - | &#x2714; | 
-|_Maximum_|_x_<sub>max</sub> at optimal <br> _y_<sub>max</sub> (1D)|optimal _y_<sub>max</sub> (1D)| multiple <br>initial points | - | &#x2714; | 
-|_Inverse_|_x_<sub>inv</sub> at optimal <br> _y_<sub>inv</sub> (1D)|optimal _y_<sub>inv</sub> (1D)| multiple <br>initial points | target _y_<sub>inv</sub>| &#x2714; |
+|_Minimum_     |_x_<sub>min</sub> at optimal <br> _y_<sub>min</sub> (1D)|optimal _y_<sub>min</sub> (1D)| multiple <br>start points | - | &#x2714; | 
+|_Maximum_     |_x_<sub>max</sub> at optimal <br> _y_<sub>max</sub> (1D)|optimal _y_<sub>max</sub> (1D)| multiple <br>start points | - | &#x2714; | 
+|_Inverse_     |_x_<sub>inv</sub> at optimal <br> _y_<sub>inv</sub> (1D)|optimal _y_<sub>inv</sub> (1D)| multiple <br>start points | target _y_<sub>inv</sub>| &#x2714; |
 
 ###### Table 1: Input and output of operation classes
 <br>
 
-The above mentioned operations operate on instances of children of the _Model_ class. Such models provide model training, evaluation and prediction for multiple data points. There are two options for model definition:
+The above mentioned operations operate on instances of children of the _Model_ class. These models provide model training, evaluation and prediction for multiple data points. There are two options for model definition:
 
-1. Assigning an instance of a class derived from _Model_ (e.g. _DarkGray_) to the constructor of an operation class (e.g. _Forward_). The construction the model class requires the reference to a method _f(self, x)_ with _self_-attribute,  or to an external function _f(x)_.
+1. Assigning an instance of a class derived from _Model_ (e.g. _DarkGray_) to the constructor of an operation class (e.g. _Forward_). The construction the model class requires the reference to a method _f_(_self, x_) with _self_-attribute,  or to an external function _f_(_x_).
 
        def f(x): return (x[0] + x[1])
        model = DarkGray(f=f)
        operation = Forward(model=model)
        x, y = operation(x=[[2, 3], [3, 4], [5, 6]])
 
-2. Assigning a model color (e.g. 'darkGray') and a method/function _f_(_x_). 
+2. Assigning a model color (e.g. 'darkGray') and a method/function (_f_(_self, x_) or _f_(_x_)). 
 
        def f(x): return (x[0] + x[1])
        operation = Forward(color='darkGray', f=f)
        x, y = operation(x=[[2, 3], [3, 4], [5, 6]])
 
-[Fig. 2](#figure-2-arguments-of-the-operation-classes) shows the arguments of these two options. The assigment of the optional _trainer_ argument is indicated by the dashed line. This argument overwrites the _train_() function of the model.
+[Fig. 2](#figure-2-arguments-of-the-operation-classes) shows the arguments of these two options. The assigment of the optional _trainer_ argument is indicated by the dashed line. This argument can overwrite the _train_() function if an alternative _train_() method should be employed.
         
                        OPERATION
                            |
@@ -91,7 +92,7 @@ The above mentioned operations operate on instances of children of the _Model_ c
 ##### Figure 2: Arguments of the operation classes
 <br>
 
-_Operation_ is a convenience class proving a unified access to all operations (_Forward, Sensitivity, Minimum, Maximum, Inverse_), see [Fig. 3](#figure-3-convenience-class-operation). All operations return a 2-tuple of the 2D arrays (_x_, _y_).
+_Operation_ is a convenience class proving a unified access to all operations (_Forward, Sensitivity, Minimum, Maximum, Inverse_), see [Fig. 3](#figure-3-convenience-class-operation). All operations return a 2-tuple of arrays of float (_x_, _y_) according to the third column of [Tab. 1]()
 
               Base
                 ^
@@ -132,12 +133,12 @@ _Operation_ is a convenience class proving a unified access to all operations (_
 <br>
 
 |Model <br> class| Model color <br>| Needs theoretical <br> model | Needs training <br> data| Aggregation <br> of classes|           
-|:-----------|:---|:--------------:|:--------:|:--------| 
-|_White_     | 'white' | &#x2714;          |          |          | 
-|_LightGray_ | 'light' | &#x2714;          | &#x2714; |          |
-|_MediumGray_| 'medium' <br>'medium-local1' <br> 'medium-global1' <br> 'medium-global2' | &#x2714; | &#x2714; | _Black_  |
-|_DarkGray_  | 'dark'  | &#x2714;          | &#x2714; | _Black_  |
-|_Black_     | 'black' |                   | &#x2714; | _Neural_ |
+|:-----------|:------------|:-----------------:|:--------:|:---------| 
+|_White_     | 'white'     | &#x2714;          |          |          | 
+|_LightGray_ | 'lightGray' | &#x2714;          | &#x2714; |          |
+|_MediumGray_| 'mediumGray' <br>'medium-local1' <br> 'medium-global1' <br> 'medium-global2' | &#x2714; | &#x2714; | _Black_  |
+|_DarkGray_  | 'darkGray'  | &#x2714;          | &#x2714; | _Black_  |
+|_Black_     | 'black'     |                   | &#x2714; | _Neural_ |
 
 ###### Table 2: Features of model classes
 <br>
@@ -145,9 +146,9 @@ _Operation_ is a convenience class proving a unified access to all operations (_
 - Class _Model_ provides the methods _train_(_X_, _Y_), _predict_(_x_), 
   _error_(_X_, _Y_) and employs the theoretical model _f_. &nbsp;&nbsp; _X_, _Y_ and _x_ are 2D arrays. 
   
-- Class _Model_ sets a method or function _f_. _f_ computes a single data point from the theoretical model _y=f(x)_.  &nbsp;&nbsp;_x_ and _y_ are 1D arrays.
+- Class _Model_ sets a method or function _f_. It computes a single data point from the theoretical model _y=f(x)_.  &nbsp;&nbsp;_x_ and _y_ are 1D arrays.
    
-- Classes _Base_, _Loop_ and _Move_ provide service for implementation of  _f_. They can create complex object structures which can coexist in space, time or abstract contexts. _f_ can be non-linear, transient and/or distributed, see [model distribution](A.-Model-distribution).
+- Classes _Base_, _Loop_ and _Move_ provide service for implementation of the theoretical model _f_. They can be used for creation of complex object structures which can coexist in space, time or abstract contexts. _f_ can be non-linear, transient and/or distributed, see [model distribution](A.-Model-distribution).
 
                Base
                 ^
