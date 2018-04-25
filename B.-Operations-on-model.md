@@ -5,13 +5,7 @@
   - [Summary of operations](#summary-of-operations)
   - [Examples](#examples)
 ***
-This section gives an overview of operations on models. It is structured into differentiation of the operations 
-   ([_Forward_](https://github.com/dwweiss/grayBoxes/tree/master/src/Forward.py),
-[_Sensitivity_](https://github.com/dwweiss/grayBoxes/tree/master/src/Sensitivity.py),
-    [_Minimum_](https://github.com/dwweiss/grayBoxes/tree/master/src/Minimum.py),
-    [_Maximum_](https://github.com/dwweiss/grayBoxes/tree/master/src/Maximum.py),
-    [_Inverse_](https://github.com/dwweiss/grayBoxes/tree/master/src/Inverse.py)),
-the options for model assignment and a summary of the operation options.
+This section gives an overview of operations on models. It is structured into differentiation of the operations _Forward, Sensitivity, Minimum, Maximum, Inverse_, the options for model assignment and a summary of the operation options.
 
 ### Operations
 
@@ -196,28 +190,32 @@ The above mentioned operations operate on instances of children of the [_Model_]
  
 Create operation, assign instance of _Model_ or function _f_(_x_) with model color:
 
-    op = OPERATION(model=MODEL) or
+    op = OPERATION(model=MODEL)
     op = OPERATION(color=COLOR, f=F)
   ***
- Model training (excluding instances of class _White_)
+ Model training (excluding _White_)
   
     kwargs = {'key0': val0, 'key1': val1, ..}
     norm = op(X=X, Y=Y, **kwargs) or 
     norm = op(XY=(X,Y), **kwargs) 
- ***     
-  Operation (prediction or optimization) on created model:
+***     
+  _Forward_, _Minimum_, _Maximum_ operations on model:
   
     x, y = op(x=x, y=y)
- ***       
- Compact form of creation, training and operation (excluding class _White_)
+***     
+  _Inverse_ operation on model:
   
-    x, y = OPERATION(model=MODEL, f=F, X=X, Y=Y, x=x, y=y, **kwargs)
-    x, y = OPERATION(color=COLOR,      X=X, Y=Y, x=x, y=y, **kwargs)
+    x, y = op(x=x, y=y)
+***       
+ Compact form of creation, training and operation (excluding _White_)
+  
+    x, y = OPERATION(model=MODEL     )(X=X, Y=Y, x=x, y=y, **kwargs)
+    x, y = OPERATION(color=COLOR, f=F)(X=X, Y=Y, x=x, y=y, **kwargs)
  ***
- Compact form of creation and operation (only class _White_)
+ Compact form of creation and operation (only _White_)
 
-    x, y = OPERATION(model=MODEL, f=F, x=x, y=y, **kwargs)
-    x, y = OPERATION(color=COLOR,      x=x, y=y, **kwargs)
+    x, y = OPERATION(model=MODEL     )(x=x, y=y, **kwargs)
+    x, y = OPERATION(color=COLOR, f=F)(x=x, y=y, **kwargs)
 
 <div align="right"><a href="Home">Home</a></div> 
       
