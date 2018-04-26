@@ -5,10 +5,6 @@
 - The FEniCS project: **FEniCS**, 2003-, [fenicsproject.org](https://fenicsproject.org/pub/tutorial/pdf/fenics-tutorial-vol1.pdf) [Online; accessed 2018-03-15], [Pdf](https://launchpadlibrarian.net/83776282/fenics-book-2011-10-27-final.pdf)
 -->
 
-###### FMI10
-> Modelica Association: Functional Mock-up Interface (**FMI**), 2010-, [fmi-standard.org](http://fmi-standard.org/) [Online; accessed 2018-04-26]
-
-
 ###### MIN80 
 > J. J. Moré, B. S. Garbow, and K. E. Hillstrom: The **MINPACK** project, 1980-, [wikipedia.org/wiki/MINPACK](https://en.wikipedia.org/wiki/MINPACK) [Online; accessed 2018-01-08], [Pdf](http://www.mcs.anl.gov/~more/ANL8074a.pdf)
 
@@ -18,6 +14,9 @@
 ###### NLB15
 > E. Zuev: **Neurolab**, 2015-02-06, [pypi.python.org/pypi/neurolab](https://pypi.python.org/pypi/neurolab) [Online; accessed 2018-01-23]
 
+###### PYF10
+> Modelon AB: **PyFMI** on [jmodelica.org](http://www.jmodelica.org/page/4924), 2010-, [Online; accessed 2018-04-26], [Pdf](https://pypi.org/project/PyFMI/) 
+ 
 ###### SCI18 
 > **SciPy**: Open Source Scientific Tools for Python, 2001-, scipy.org [Online; accessed 2018-01-08], [Html](https://docs.scipy.org/doc/scipy/reference/tutorial/optimize.html)
 
@@ -32,6 +31,9 @@
 
 ###### BOH06
 > T. P. Bohlin: Practical grey-box process identification, Theory and applications (Advances in industrial control), Springer (London), 2006, ISBN: 978-1-846-28402-1
+
+###### FMI10
+> Modelica Association: Functional Mock-up Interface (**FMI**), 2010-, [fmi-standard.org](http://fmi-standard.org/) [Online; accessed 2018-04-26] 
 
 ###### HAU08
 > J. Hauth: Grey Box Modelling for Nonlinear Systems. PhD thesis, Technische Universität Kaiserslautern, 2008, [Pdf](https://kluedo.ub.uni-kl.de/files/2045/diss.pdf)
