@@ -5,6 +5,10 @@
 - The FEniCS project: **FEniCS**, 2003-, [fenicsproject.org](https://fenicsproject.org/pub/tutorial/pdf/fenics-tutorial-vol1.pdf) [Online; accessed 2018-03-15], [Pdf](https://launchpadlibrarian.net/83776282/fenics-book-2011-10-27-final.pdf)
 -->
 
+###### FMI10
+> Modelica Association: Functional Mock-up Interface (**FMI**), 2010-, [fmi-standard.org](http://fmi-standard.org/) [Online; accessed 2018-04-26]
+
+
 ###### MIN80 
 > J. J. Moré, B. S. Garbow, and K. E. Hillstrom: The **MINPACK** project, 1980-, [wikipedia.org/wiki/MINPACK](https://en.wikipedia.org/wiki/MINPACK) [Online; accessed 2018-01-08], [Pdf](http://www.mcs.anl.gov/~more/ANL8074a.pdf)
 
