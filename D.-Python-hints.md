@@ -94,7 +94,7 @@ Assignment of a new method to a class instance with access to _self_.* members. 
 
 ##### Line color
 
-Line colors can be chosen out of different color lists. The default color cycle is the tableau colors from the T10 categorical palette:
+Line colors can be chosen out of different color lists. The default color cycle is T10 from the categorical palette:
  
     {'tab:blue', 'tab:orange', 'tab:green', 'tab:red', 'tab:purple', 
      'tab:brown', 'tab:pink', 'tab:gray', 'tab:olive', 'tab:cyan'}
