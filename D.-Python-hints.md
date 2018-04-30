@@ -7,6 +7,7 @@ This sections presents selected commands useful for model creation.
 - [Merge columns of numpy array](#merge-columns)
 - [Split columns of numpy array](#split-columns)
 - [Call external code](#call-external-code)
+- [Plotting](#Plotting)
 
 ***
 
@@ -86,3 +87,16 @@ Assignment of a new method to a class instance with access to _self_.* members. 
                   [sys.executable, function, 'worker'], input=pickle.dumps(x)))
 
             print('x:', x, '\ny:', y)
+
+***
+
+### Plotting
+
+##### Line color
+
+Line colors can be chosen out of different color lists. The default color cycle is the tableau colors from the T10 categorical palette:
+ 
+    {'tab:blue', 'tab:orange', 'tab:green', 'tab:red', 'tab:purple', 
+     'tab:brown', 'tab:pink', 'tab:gray', 'tab:olive', 'tab:cyan'}
+
+    plt.plot(..., c='tab:gray')
