@@ -76,7 +76,7 @@ of the _Loop_ class, see [Fig. 3](#figure-3--recursive-call-of-pre-control-and-p
     leader object
        ^
        |
-     --|---------                                 transient or
+     --|---------                                transient or
     | leader()   |                             ---iterative----
     |------------|         ---> pre()         |                ^
     |            |        |                   v                |
