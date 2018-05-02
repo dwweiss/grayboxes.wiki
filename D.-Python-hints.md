@@ -99,4 +99,6 @@ Line colors can be chosen out of different color lists. The default color cycle 
     {'tab:blue', 'tab:orange', 'tab:green', 'tab:red', 'tab:purple', 
      'tab:brown', 'tab:pink', 'tab:gray', 'tab:olive', 'tab:cyan'}
 
-    plt.plot(..., c='tab:gray')
+Example:
+
+    plt.plot(x, y, c='tab:gray')
