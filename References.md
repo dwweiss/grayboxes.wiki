@@ -24,7 +24,7 @@
 
 <div align="right"><a href="Home">Home</a></div>
 
-### References
+### Publications
 
 ###### BAC11
 > P. Bacher, H. Madsen: Identifying suitable models for the heat dynamics of buildings, Energy and Buildings 43 (2011) 1511–1522, [Pdf](http://henrikmadsen.org/wp-content/uploads/2014/05/Journal_article_-_2011_-_Identifying_suitable_models_for_the_heat_dynamics_of_buildings.pdf)
