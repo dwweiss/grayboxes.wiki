@@ -2,12 +2,10 @@
 
 This sections presents selected commands useful for model creation.
 
-- [Replace a method of a class instance](#replace-class-method)
-- [Merge rows of numpy array](#merge-rows)
-- [Merge columns of numpy array](#merge-columns)
-- [Split columns of numpy array](#split-columns)
-- [Call external code](#call-external-code)
-- [Plotting](#Plotting)
+- [Replace a method](#replace-class-method) of a class instance
+- Numpy arrays: [Merge](#merge-rows) rows, [Merge](#merge-columns) columns, [Split](#split-columns) columns
+- Call [external code](#call-external-code)
+- [Plotting](#plotting)
 
 ***
 
