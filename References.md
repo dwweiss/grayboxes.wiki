@@ -6,7 +6,7 @@
 -->
 
 ###### LMF14
-> M. Newville, T. Stensitzki; D. B. Allen, A. Ingargiola et al: **LMFIT** - Non-Linear Least-Squares Minimization and Curve-Fitting for Python, 2014-, [html](https://lmfit.github.io/lmfit-py/intro.html) [Online; accessed 2018-05-18]
+> M. Newville, T. Stensitzki, D. B. Allen, A. Ingargiola et al: **LMFIT** - Non-Linear Least-Squares Minimization and Curve-Fitting for Python, 2014-, [html](https://lmfit.github.io/lmfit-py/intro.html) [Online; accessed 2018-05-18]
 
 ###### MIN80 
 > J. J. Moré, B. S. Garbow, and K. E. Hillstrom: The **MINPACK** project, 1980-, [wikipedia.org/wiki/MINPACK](https://en.wikipedia.org/wiki/MINPACK) [Online; accessed 2018-01-08], [Pdf](http://www.mcs.anl.gov/~more/ANL8074a.pdf)
