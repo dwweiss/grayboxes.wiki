@@ -1,5 +1,6 @@
 ### Libraries
 
+
 <!--
 ###### FEN03 
 - The FEniCS project: **FEniCS**, 2003-, [fenicsproject.org](https://fenicsproject.org/pub/tutorial/pdf/fenics-tutorial-vol1.pdf) [Online; accessed 2018-03-15], [Pdf](https://launchpadlibrarian.net/83776282/fenics-book-2011-10-27-final.pdf)
@@ -22,6 +23,9 @@
  
 ###### SCI18 
 > **SciPy**: Open Source Scientific Tools for Python, 2001-, scipy.org [Online; accessed 2018-01-08], [Html](https://docs.scipy.org/doc/scipy/reference/tutorial/optimize.html)
+
+###### UMF14
+> R. Cimrman: Scikit-**Umfpack**, 2014-, [pypi.org/project/scikit-umfpack](https://pypi.org/project/scikit-umfpack) [Online; accessed 2018-05-25]
 
 ***
 
