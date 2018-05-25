@@ -9,6 +9,8 @@
 - [Numerical mpi4py Example](http://doc.sagemath.org/html/en/thematic_tutorials/numerical_sage/parallel_laplace_solver.html)
 -->
 
+#### Scipy
+- [Scipy Lecture Notes](https://www.scipy-lectures.org/index.html)  
 
 #### Neural Network
 - [NeuroLab](https://code.google.com/archive/p/neurolab/)
