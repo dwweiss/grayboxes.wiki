@@ -51,6 +51,9 @@ Technology Conference, Budapest, Hungary, 2001, [Pdf](http://www.control.isy.liu
 ###### VAL09
 > K. Valen-Sendstad, H. P. Langtangen, B. A. Pettersson Reif, K. A. Mardal: Implementing a k-epsilon Turbulence Model in the FEniCS FiniteElement Programming Environment,  Proc. of Fifth National Conference on Computational Mechanics (MekIT'09), 2009, [Pdf](https://www.researchgate.net/publication/51994398_Implementing_a_k-epsilon_Turbulence_Model_in_the_FEniCS_Finite_Element_Programming_Environment), [Code](https://launchpad.net/cbcpdesys/+download)
 
+###### VAR11
+> G. Varoquaux et al: Scipy Lecture Notes, 2011-, [scipy-lectures.org](https://www.scipy-lectures.org/index.html), [Online; accessed 2018-05-25]  
+
 ###### WEI07
 > D. Weiss, K. H. Christensen and J. K. Kristensen: Computerized calibration of thermo-mechanical welding models, H. Cerjak, H.K.D.H. Bhadeshia, E. Kozeschnik. (Eds.): Mathematical Modelling of Weld Phenomena 8, 2007, Verlag der Technischen Universität Graz, pp. 469-484, 
 [Pdf](https://github.com/dwweiss/grayboxes/blob/master/doc/modelling/2006%20Graz%20Weiss%20et%20al.pdf)
