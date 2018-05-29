@@ -1,4 +1,4 @@
-<img src="https://github.com/dwweiss/grayboxes/blob/master/doc/logo/logo_bw_rot.png"
+<img src="https://github.com/dwweiss/grayboxes/blob/master/doc/logo/logo_colored.png"
 alt="IMAGE ALT TEXT HERE" width="50" height="50" border="10" />
 &nbsp;  &nbsp; <em><b><font size="20"> grayboxes </font></b></em>
 
