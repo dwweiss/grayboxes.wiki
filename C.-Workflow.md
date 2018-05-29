@@ -17,7 +17,7 @@ This section describes the workflow for creation of the model pool, candidate se
 #### 1. Modelling objective
 
    - Differentiation into inverse problem, optimization, failure analysis
-   - Definition of cost function
+   - Definition of objective function
 
 ***
 
