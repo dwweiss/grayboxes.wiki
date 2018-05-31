@@ -95,7 +95,7 @@ of the _Loop_ class, see [Fig. 3](#figure-3--recursive-call-of-pre-control-and-p
 
 <div align="right"><a href="Home">Home</a></div>
 
-### 2 Followers versus cooperators
+### 2. Followers versus cooperators
 
 Leader objects have limited permissions when interacting with cooperators:
 
