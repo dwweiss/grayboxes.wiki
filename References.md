@@ -9,11 +9,14 @@
 > M. Newville, T. Stensitzki, D. B. Allen, A. Ingargiola et al: **LMFIT** - Non-Linear Least-Squares Minimization and Curve-Fitting for Python, 2014-, [html](https://lmfit.github.io/lmfit-py/intro.html) [Online; accessed 2018-05-18]
 -->
 
-###### MIN80 
-> J. J. Moré, B. S. Garbow, and K. E. Hillstrom: The **MINPACK** project, 1980-, [wikipedia.org/wiki/MINPACK](https://en.wikipedia.org/wiki/MINPACK) [Online; accessed 2018-01-08], [Pdf](http://www.mcs.anl.gov/~more/ANL8074a.pdf)
+###### MGA18
+> K. Arendt: **modestga** project, Genetic Algorithm with Scipy's _minimize_ interface, 2018-,  [Online; accessed 2018-06-03], [github](https://github.com/krzysztofarendt/modestga)
 
 ###### MPI18 
 > **MPI** Forum: Message Passing Interface, [mpi-forum.org](http://mpi-forum.org/docs/) [Online; accessed 2018-03-14]
+
+###### MIN80 
+> J. J. Moré, B. S. Garbow, and K. E. Hillstrom: The **MINPACK** project, 1980-, [wikipedia.org/wiki/MINPACK](https://en.wikipedia.org/wiki/MINPACK) [Online; accessed 2018-01-08], [Pdf](http://www.mcs.anl.gov/~more/ANL8074a.pdf)
 
 ###### NLB15
 > E. Zuev: **Neurolab**, 2015-02-06, [pypi.python.org/pypi/neurolab](https://pypi.python.org/pypi/neurolab) [Online; accessed 2018-01-23]
