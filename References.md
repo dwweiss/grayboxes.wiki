@@ -10,7 +10,7 @@
 -->
 
 ###### MGA18
-> K. Arendt: **modestga** project, Genetic Algorithm with Scipy's _minimize_ interface, 2018-,  [Online; accessed 2018-06-03], [github](https://github.com/krzysztofarendt/modestga)
+> K. Arendt: **Modestga**, Genetic Algorithm with a Scipy-like interface, 2018-,  [Online; accessed 2018-06-03], [github](https://github.com/krzysztofarendt/modestga)
 
 ###### MPI18 
 > **MPI** Forum: Message Passing Interface, [mpi-forum.org](http://mpi-forum.org/docs/) [Online; accessed 2018-03-14]
