@@ -15,14 +15,17 @@
 
 Parallelization is supported in the following ways:
 
-- Execution of _Model.predict_() on multiple cores when performing 
-    - multiple forward simulation, 
-    - sensitivity analysis and 
-    - training of medium gray and dark gray box models
+- Execution of _Model.predict_() on multiple cores when
+    - performing multiple forward simulation
+    - cross-wise scanning in sensitivity analysis 
+    - calculating mean square sum in light gray box training
+    - computing set of results for local training of medium gray box
+    - computing difference between target and prediction with the theoretical model in dark gray box training
 
+<!--
 - Parallelization of external functions assigned to _Model.f(x)_
-
-- Parallelization of training of neural networks via _Model.train_()  
+-->
+- Parallelization of training of neural networks via _Model.train_()  [in progress]
 
 ***
 
