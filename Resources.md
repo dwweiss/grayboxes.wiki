@@ -40,6 +40,8 @@
 - Html [[general]](https://www.w3schools.com/html/default.asp)
    [[special characters]](http://www.htmlhelp.com/reference/html40/entities/symbols.html)
 
+- Style [[abbreviations]](https://www.allacronyms.com/integral/abbreviated)
+
 
 <!--
 - [Style](http://www.apsstylemanual.org/apsHouseStyle/synopsis.htm)
