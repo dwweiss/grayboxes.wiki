@@ -5,6 +5,7 @@ This sections presents selected commands useful for model creation.
 - [Replace a method](#replace-class-method) of a class instance
 - Numpy arrays: [Merge](#merge-rows) rows, [Merge](#merge-columns) columns, [Split](#split-columns) columns
 - Call [external code](#call-external-code)
+- [Executes script](#execution-of-scripts-in-windows-file-manager) in Windows file manager
 - [Plotting](#plotting)
 
 ***
@@ -85,6 +86,18 @@ Assignment of a new method to a class instance with access to _self_.* members. 
                   [sys.executable, function, 'worker'], input=pickle.dumps(x)))
 
             print('x:', x, '\ny:', y)
+
+***
+
+### Execution of scripts in Windows file manager
+
+1. Install Python 3.0 or newer
+2. Find location of "python.exe" employing windows command _where_:
+
+       > where python.exe
+
+3. In file manager: [Properties] -> [Change] -> [Browse] to: 'python.exe'
+4. Now this python script starts with double-click in file manager
 
 ***
 
