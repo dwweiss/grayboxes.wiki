@@ -1,5 +1,5 @@
 #### Installation
-- [Installation of Linux](https://github.com/dwweiss/grayBoxes/blob/master/doc/installation/installation.md#installation-proposal)  with Python IDE and required libraries
+- [Installation of Linux](https://github.com/dwweiss/grayboxes/blob/master/doc/installation/installation.md#installation-proposal)  with Python IDE and required libraries
 - Optional packages [[Anaconda]](https://www.anaconda.com/download/)
   [[Canopy]](https://store.enthought.com/downloads/)
 
