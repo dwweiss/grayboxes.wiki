@@ -1,6 +1,6 @@
 #### Installation
-- [Installation on Linux](https://github.com/dwweiss/grayboxes/blob/master/doc/installation/linuxinstallation.md#installation-proposal)  with Python IDE and required libraries
-- [Installation of packages on Windows](https://github.com/dwweiss/grayboxes/blob/master/doc/installation/windowsinstallation.md#installation-proposal)
+- Installation on [Linux](https://github.com/dwweiss/grayboxes/blob/master/doc/installation/linuxinstallation.md#installation-proposal)  with Python IDE and required libraries
+- Installation of packages on [Windows](https://github.com/dwweiss/grayboxes/blob/master/doc/installation/windowsinstallation.md#installation-proposal)
 - Optional packages [[Anaconda]](https://www.anaconda.com/download/)
   [[Canopy]](https://store.enthought.com/downloads/)
 
