@@ -1,5 +1,5 @@
 <div align="right">
-<img src="https://github.com/dwweiss/grayboxes/blob/master/doc/logo/Mehrspaenner_quer.jpg" alt="Mehrspaenner">
+<img src="https://github.com/dwweiss/grayboxes/blob/master/doc/fig/Mehrspaenner_quer.jpg" alt="Mehrspaenner">
 
 <small>By <a href="//commons.wikimedia.org/w/index.php?title=User:Xocolatl&amp;action=edit&amp;redlink=1" class="new" title="User:Xocolatl (page does not exist)">Xocolatl</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=31476507">Link</a></small></div>
 
