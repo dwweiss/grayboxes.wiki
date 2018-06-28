@@ -96,7 +96,7 @@ Assignment of a new method to a class instance with access to _self_.* members. 
 
        > where /R c:/ python*.exe
 
-3. In file manager: [Properties] -> [Change] -> [Browse] to: 'python.exe'
+3. In file manager: [Properties] -> [Change] -> [Browse] to: 'python*.exe'
 4. Now this python script starts with double-click in file manager
 
 ***
