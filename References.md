@@ -65,6 +65,10 @@ Technology Conference, Budapest, Hungary, 2001, [Pdf](http://www.control.isy.liu
 > D. Weiss, K. H. Christensen and J. K. Kristensen: Computerized calibration of thermo-mechanical welding models, H. Cerjak, H.K.D.H. Bhadeshia, E. Kozeschnik. (Eds.): Mathematical Modelling of Weld Phenomena 8, 2007, Verlag der Technischen Universität Graz, pp. 469-484, 
 [Pdf](https://github.com/dwweiss/grayboxes/blob/master/doc/modelling/2006%20Graz%20Weiss%20et%20al.pdf)
 
+###### WEI17
+> D. W. Weiss: Error compensation in flow meters, DANSIS Seminar on Flow Metering, Skanderborg, 2017, 
+[Pdf](http://s3-eu-west-1.amazonaws.com/foreninglet-wordpress-offload-s3/wp-content/uploads/sites/53/2017/10/04203335/171003_Error_compensation.pdf)
+
 ###### WHI94
 > B. Whiten: Determination of parameter relations within non-linear models, Signum Newsletter, Special Interest Group on Numerical mathematics, Vol. 29, No. 3 &amp; 4, 1994, ACM Press, pp. 2-5
 
