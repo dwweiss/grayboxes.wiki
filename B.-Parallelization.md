@@ -106,7 +106,7 @@ The space step size is reduced to <em>1/nx = 1/100</em>  and the number of time 
 
 ### 3. External function f(x)
 
-Parallelization when executing external codes can be done with _subprocess_.check_output(). In [Fig. 3.1](#figure-31-call-of-external-code-function) _master.py_ calls _worker.py_ in a subprocess.
+Parallelization when executing external codes can be done with _subprocess_.check_output(). In [Fig. 3.1](#figure-31-call-of-external-function) _master.py_ calls _worker.py_ in a subprocess.
 
 <br>
 
@@ -130,7 +130,7 @@ Parallelization when executing external codes can be done with _subprocess_.chec
 
     print('input x:', x, '\n', 'output y:', y)
 
-###### Figure 3.1 Call of external code function
+###### Figure 3.1 Call of external function
 
 ***
 
