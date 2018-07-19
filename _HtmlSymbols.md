@@ -1,7 +1,3 @@
-### HTML Symbols
-
-***
-
 #### Mathematical Symbols
     →  &rarr;      ⇒  &rArr;      ⇔  &hArr;
     &  &amp;   
