@@ -1,22 +1,13 @@
 ### Libraries
 
-
-<!--
-###### FEN03 
-- The FEniCS project: **FEniCS**, 2003-, [fenicsproject.org](https://fenicsproject.org/pub/tutorial/pdf/fenics-tutorial-vol1.pdf) [Online; accessed 2018-03-15], [Pdf](https://launchpadlibrarian.net/83776282/fenics-book-2011-10-27-final.pdf)
-
-###### LMF14
-> M. Newville, T. Stensitzki, D. B. Allen, A. Ingargiola et al: **LMFIT** - Non-Linear Least-Squares Minimization and Curve-Fitting for Python, 2014-, [html](https://lmfit.github.io/lmfit-py/intro.html) [Online; accessed 2018-05-18]
--->
-
 ###### MGA18
 > K. Arendt: **Modestga**, Genetic Algorithm with a Scipy-like interface, 2018-,  [Online; accessed 2018-06-03], [github](https://github.com/krzysztofarendt/modestga)
 
-###### MPI18 
-> **MPI** Forum: Message Passing Interface, [mpi-forum.org](http://mpi-forum.org/docs/) [Online; accessed 2018-03-14]
-
 ###### MIN80 
 > J. J. Moré, B. S. Garbow, and K. E. Hillstrom: The **MINPACK** project, 1980-, [wikipedia.org/wiki/MINPACK](https://en.wikipedia.org/wiki/MINPACK) [Online; accessed 2018-01-08], [Pdf](http://www.mcs.anl.gov/~more/ANL8074a.pdf)
+
+###### MPI18 
+> **MPI** Forum: Message Passing Interface, [mpi-forum.org](http://mpi-forum.org/docs/) [Online; accessed 2018-03-14]
 
 ###### NLB15
 > E. Zuev: **Neurolab**, 2015-02-06, [pypi.python.org/pypi/neurolab](https://pypi.python.org/pypi/neurolab) [Online; accessed 2018-01-23]
@@ -41,6 +32,9 @@
 
 ###### BOH06
 > T. P. Bohlin: Practical grey-box process identification, Theory and applications (Advances in industrial control), Springer (London), 2006, ISBN: 978-1-846-28402-1
+
+###### CHO18
+> F. Chollet: Deep learning with Python, Manning Publications Co, Shelter Island, NY, 2018, [Pdf](http://www.deeplearningitalia.com/wp-content/uploads/2017/12/Dropbox_Chollet.pdf)
 
 ###### FMI10
 > Modelica Association: Functional Mock-up Interface (**FMI**), 2010-, [fmi-standard.org](http://fmi-standard.org/) [Online; accessed 2018-04-26] 
