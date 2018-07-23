@@ -7,7 +7,7 @@ Implementation of gray box models in process modelling
 
 ***
 
-#### Abstract
+### Abstract
 
 Data-driven modelling is gaining interest due to the availibility of machine learning tools such as TensorFlow, Keras etc. The success of data-driven tools is bound to the availibility of large data sets. 
 In contrast, multi-purpose packages employing finite element or finite volume methods are not dependent on data. They are often limitated in reproducing the behaviour  of the real process. This is especially true if the process to be modelled has chaotic elements as for instance in welding.
@@ -19,7 +19,7 @@ white box, gray box and black box models is provided. The generic model access a
 
 <br>
 
-#### Disclaimer
+### Disclaimer
 
 Throughout the Wiki one will find links to external websites and servers. Although the author makes every effort to ensure these links are up to date and do not link to illegal or unethical content, he cannot take responsibility for content maintained by external providers.
 
