@@ -256,8 +256,8 @@ line).
     # followerships, Jens and Sanne become followers of the new Jensen Junior
     # family and cooperators of Jensen and Christensen families (figure 7)
     JensenJuniorFamily = Base('jensenJuniorFamily')
-          JensenFamily.releaseFollower(Jens)
-     ChristensenFamily.releaseFollower(Sanne)
+          JensenFamily.release(Jens)
+     ChristensenFamily.release(Sanne)
     JensenJuniorFamily.setFollower([Jens, Sanne])
           JensenFamily.setCooperator(Jens)
      ChristensenFamily.setCooperator(Sanne)
@@ -277,7 +277,7 @@ line).
     # alternatively, Jensen Jr. family could become a cooperator of both
     # originating families because the Jensen Jr. family can be an independent
     # object without leader
-    JensenFamily.releaseFollower(JensenJuniorFamily)
+    JensenFamily.release(JensenJuniorFamily)
     JensenFamily.setCooperator(JensenJuniorFamily)
 
     # relationship checks
