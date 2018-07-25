@@ -183,8 +183,8 @@ families will be converted to cooperator relationships, see
                                        # Note: Here setCooperator() is
                                        #     identical to setFollower() be-
                                        #     cause object has a already leader
-    print(str(JensenFamily))
-    print(str(ChristensenFamily))
+    print(JensenFamily)
+    print(ChristensenFamily)
 
     JensenFamily()         # calls Sanne's pre(), task(), post() functions once
         # because Sanne is cooperator of the Jensen family. Jens' pre(), task()
