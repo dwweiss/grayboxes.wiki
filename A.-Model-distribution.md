@@ -200,15 +200,15 @@ families will be converted to cooperator relationships, see
     b =         JensenFamily.isCooperator('sanne')    # b: True
     b =      id(JensenFamily) == id(Jens.leader())    # b: True
     b =      id(JensenFamily) == id(Sanne.leader())   # b: False
-    p =         JensenFamily.follower('jens')         # p: not None
-    p =         JensenFamily.follower('sanne')        # p: None
+    p =         JensenFamily['jens']                  # p: not None
+    p =         JensenFamily['sanne']                 # p: None
 
     b =    ChristensenFamily.isCooperator('jens')     # b: True
     b =    ChristensenFamily.isCooperator('sanne')    # b: False
     b = id(ChristensenFamily) == id(Jens.leader())    # b: False
     b = id(ChristensenFamily) == id(Sanne.leader())   # b: True
-    p =    ChristensenFamily.follower('jens')         # p: None
-    p =    ChristensenFamily.follower('sanne')        # p: not None
+    p =    ChristensenFamily['jens']                  # p: None
+    p =    ChristensenFamily['sanne']                 # p: not None
 
 ##### Figure 6 : Code segment - Cooperation between the 2 families, still 2 independent leaders
 
@@ -216,7 +216,7 @@ families will be converted to cooperator relationships, see
 
 ### Example 2 : Marriage
 
-Creation of a new leader (Jensen Junior family) with followship to Jensen 
+Creation of a new leader (Jensen Junior family) with followership to Jensen 
 family (solid line) and cooperation to Christensen family (dotted line).
 Jens and Sanne are followers to Jensen Junior family as husband and wife 
 (solid line). Also Jens is cooperator to Jensen family as son (dotted 
@@ -253,7 +253,7 @@ line).
     ChristensenFamily.setFollower([Sanne, Pia])
 
     # now Jensen and Christensen families release Jens and Sanne from their
-    # followships, Jens and Sanne become followers of the new Jensen Junior
+    # followerships, Jens and Sanne become followers of the new Jensen Junior
     # family and cooperators of Jensen and Christensen families (figure 7)
     JensenJuniorFamily = Base('jensenJuniorFamily')
           JensenFamily.releaseFollower(Jens)
