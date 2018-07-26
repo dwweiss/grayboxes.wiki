@@ -17,11 +17,7 @@ A remedy is the combination of theoretical (white box) with empirical (black box
 _grayboxes_ contributes to the creation and evaluation of combined models. A Python framework for implementation of
 white box, gray box and black box models is provided. The generic model access and the possibility to distribute models over subdomains supports long-distance collaboration.
 
-<br>
 
-### Disclaimer
-
-Throughout the Wiki one will find links to external websites and servers. Although every effort has been made to ensure these links are up to date and do not link to illegal or unethical content, the author cannot take responsibility for content maintained by external providers.
 
 
 
