@@ -31,6 +31,9 @@
 
 - [traitsUI](http://docs.enthought.com/traitsui/index.html)
 
+#### Data formats
+
+- [Excel](https://xlsxwriter.readthedocs.io/working_with_pandas.html)
 
 #### Wiki
 - Markdown [[online editor]](https://stackedit.io)
