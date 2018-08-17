@@ -6,7 +6,7 @@
 ### Content
 
 1. [Parallelization options](#1-parallelization-options)
-2. [Method Model.predict()](#2-method-modelpredict)
+2. [Method BoxModel.predict()](#2-method-modelpredict)
 3. [External function f(x)](#3-external-function-fx)
 
 ***
@@ -15,26 +15,23 @@
 
 Parallelization is supported in the following ways:
 
-- Execution of _Model.predict_() on multiple cores when
+- Execution of _BoxModel.predict_() on multiple cores when
     - performing multiple forward simulation
     - cross-wise scanning in sensitivity analysis 
     - calculating mean square sum in light gray box training
     - computing set of results for local training of medium gray box
     - computing difference between target and prediction with the theoretical model in dark gray box training
 
-<!--
-- Parallelization of external functions assigned to _Model.f(x)_
--->
-- Parallelization of training of neural networks via _Model.train_()  [in progress]
+- Parallelization of training of neural networks via _BoxModel.train_()  [in progress]
 
 ***
 
 <div align="right"><a href="Home">Home</a></div>
 
 
-### 2. Method Model.predict()
+### 2. Method BoxModel.predict()
 
-MPI (message passing interface) is employed for execution of _f(x)_ on multiple cores, see [Fig. 2.1](#figure-21-parallelization-of-method-modelpredict) and the implementation in [parallel.py](https://github.com/dwweiss/grayboxes/blob/master/tests/test_parallel.py#L92).
+MPI (message passing interface) is employed for execution of _f(x)_ on multiple cores, see [Fig. 2.1](#figure-21-parallelization-of-method-modelpredict) and the implementation in [parallel.py](https://github.com/dwweiss/grayboxes/blob/master/grayboxes/parallel.py).
 
     import mpi4py.MPI
     comm = MPI.COMM_WORLD
@@ -58,14 +55,14 @@ MPI (message passing interface) is employed for execution of _f(x)_ on multiple 
     yAll = comm.gather(yProc, 0)
     y = yMerge(yAll)
  
-###### Figure 2.1 Parallelization of method Model.predict()
+###### Figure 2.1 Parallelization of method BoxModel.predict()
 
 <br>
 <br>
 
 Models implemented with _grayboxes_ are typically called via _mpiexec_ if parallel execution is required, see [Fig. 2.2](#figure-22--example-of-parallel-model-execution-on-12-cores).
 
-    mpiexec -n 12 python3 parallel.py
+    mpiexec -n 12 python3 foo.py
 
 ###### Figure 2.2 : Example of parallel model execution on 12 cores  
 
@@ -75,7 +72,7 @@ Models implemented with _grayboxes_ are typically called via _mpiexec_ if parall
 The number of cores passed to _mpiexec_ should not exceed the number of physical cores as returned by  _psutils_.cpu_count(logical=False). Using the number of logical cores as returned by 
 _mpi4py.MPI_.COMM_WORLD.Get_size_() or by _psutils_.cpu_count() is causing overhead without reducing the wall clock time. 
 
-[Fig. 2.3](#figure-23--wall-clock-time-vs-process-number-2-for-loops) shows exemplary the wall clock time versus the number of processes for executing the snippet below 500 times on two Intel Xeon 5690 (3.5 GHz, 192 GByte RAM) with 12 physical cores and 24 logical cores, see full code [parallel.py](https://github.com/dwweiss/grayboxes/blob/master/grayboxes/parallel.py#L409). While the wall clock time decreases for a number of processes up to 12, the wall clock time remains almost constant for numbers between 13 and 24 due to the relatively small size of the passed messages of 8 kbytes.     
+[Fig. 2.3](#figure-23--wall-clock-time-vs-process-number-2-for-loops) shows exemplary the wall clock time versus the number of processes for executing the snippet below 500 times on two Intel Xeon 5690 (3.5 GHz, 192 GByte RAM) with 12 physical cores and 24 logical cores, see full code [test_parallel.py](https://github.com/dwweiss/grayboxes/blob/master/tests/test_parallel.py#L92). While the wall clock time decreases for a number of processes up to 12, the wall clock time remains almost constant for numbers between 13 and 24 due to the relatively small size of the passed messages of 8 kbytes.     
 
     def f(x, **kwargs):
         for i in range(10*1000):
@@ -136,8 +133,3 @@ Parallelization when executing external codes can be done with _subprocess_.chec
 
 <div align="right"><a href="Home">Home</a></div>
 
-<!--
-### 4. Training of Empirical Model
-
-<div align="right"><a href="Home">Home</a></div>
--->
