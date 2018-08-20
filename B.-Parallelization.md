@@ -45,7 +45,7 @@ MPI (message passing interface) is employed for execution of _f(x)_ on multiple 
         xAll = None
     xProc = comm.scatter(xAll, 0)
 
-    # excutes method f(x) on multiple cores 
+    # executes method f(x) on multiple cores 
     yProc = []
     for xPoint in xProc:
         yPoint = self.f(xPoint, **kwargs) if xPoint[0] != np.inf else [np.inf]
