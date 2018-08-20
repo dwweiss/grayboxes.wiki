@@ -31,7 +31,7 @@ Parallelization is supported in the following ways:
 
 ### 2. Method BoxModel.predict()
 
-MPI (message passing interface) is employed for execution of _f(x)_ on multiple cores, see [Fig. 2.1](#figure-21-parallelization-of-method-modelpredict) and the implementation in [parallel.py](https://github.com/dwweiss/grayboxes/blob/master/grayboxes/parallel.py).
+MPI (message passing interface) is employed for execution of _f(x)_ on multiple cores, see [Fig. 2.1](#figure-21-parallelization-of-method-modelpredict) and the implementation in [parallel.py](https://github.com/dwweiss/grayboxes/blob/master/grayboxes/parallel.py#L58).
 
     import mpi4py.MPI
     comm = MPI.COMM_WORLD
