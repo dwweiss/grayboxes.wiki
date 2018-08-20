@@ -14,7 +14,7 @@ In contrast, multi-purpose packages employing finite element or finite volume me
 
 A remedy is the combination of theoretical (white box) with empirical (black box) models. Such gray box models lower the expenses of theoretical model development and can be calibrated to observed data, however it is still difficult to estimate the split in the share of the empirical submodel relative to the theoretical one. The availability of such an estimate is essential for evaluation of the model reliability and its further development.  
 
-_grayboxes_ contributes to the creation and evaluation of combined models. A Python framework for implementation of
+_grayboxes_ contributes to the creation and evaluation of hybrid models. A Python framework for implementation of
 white box, gray box and black box models is provided. The generic model access and the possibility to distribute models over subdomains supports long-distance collaboration.
 
 
