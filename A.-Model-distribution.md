@@ -8,11 +8,11 @@
       
 ### 1. Recursive call of control loop
        
-All models except purely empirical ones are based on theoretical submodels.
-The parent class of white box models is class _Model_. Building complexer 
-models is supported by implementation of submodels on distributed subdomains.
+White box and gray box models employ theoretical submodels. The building of complex 
+submodels can be supported by distribution on logical or physical subdomains.
+Distributed theoretical models are organized in overlapping trees with unique keys. 
 
-They are organized in overlapping trees with unique keys. The concept of
+The concept of
 conservative leader-follower relationships (authoritarian) is extended by
 leader-cooperator relationships (partnership). The differentiation into
 leader-follower and leader-cooperator relationships allows the creation of
@@ -20,7 +20,7 @@ complex object structures which can coexist in space, time or abstract
 contexts, [Fig. 1](#figure-1--subdomains-on-classic-tree-structure-extended-by-cooperators).
 The preprocesses, tasks and postprocesses on all subdomains are called 
 recursively starting with the _root_() subdomain. The code execution 
-sequence is shown in [Fig. 2](#figure-2--code-excution-sequence-of-root).
+sequence is shown in [Fig. 2](#figure-2--code-execution-sequence-of-root).
  
 <br>
 
@@ -45,7 +45,7 @@ sequence is shown in [Fig. 2](#figure-2--code-excution-sequence-of-root).
        |                               
         ---> post()
               
-##### Figure 2 : Code excution sequence of _root_() 
+##### Figure 2 : Code execution sequence of _root_() 
 
 This structure supports:
 
