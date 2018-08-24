@@ -1,114 +1,130 @@
 ### Content
 
-This section describes the workflow for creation of the model pool, candidate selection and evaluation.
+This section describes the workflow for operations on box models with theoretical submodels
 
-1. [Modelling objective](#1-modelling-objective)
-2. [Analysis of observation](#2-analysis-of-observation-data-and-rules)
-3. [Black box model](#3-black-box-model)
-4. [Theoretical submodel pool](#4-pool-of-theoretical-submodels)
-5. [Initial operation setup](#5-initial-operation-setup)
-6. [Light gray box models](#6-light-gray-box-models)
-7. [Dark gray box models](#7-dark-gray-box-models-if-no-unique-model-output)
-8. [Medium gray box models](#8-medium-gray-box-models)
-9. [Best box model candidate](#9-selection-and-evaluation-of-best-model-candidate)
-10. [Optimization and inverse problem solution](#10-optimization-and-inverse-problem-solution)
+- [Modelling objective](#modelling-objective)
+- [Analysis of observation](#analysis-of-observation)
+- [Black box model](#black-box-model)
+- [Initial operation setup](#initial-operation-setup)
+- [Theoretical submodel pool](#pool-of-theoretical-submodels)
+- [Second operation setup](#second-operation-setup)
+- [Light gray box models](#light-gray-box-models)
+- [Dark gray box models](#dark-gray-box-models-if-no-unique-model-output)
+- [Medium gray box models](#medium-gray-box-models)
+- [Best box model candidate](#selection-and-evaluation-of-best-model-candidate)
+- [Optimization and inverse problem solution](#optimization-and-inverse-problem-solution)
  
 ***
 
-#### 1. Modelling objective
-   - Differentiation into inverse problem, optimization, failure analysis
-   - Definition of objective function
-   - Define a pool of operation setups
-   - Select an initial operation setup
-
+#### Modelling objective
+   - Differentiate into inverse problem, optimization, failure analysis
+   - Define cost function for optimizations
 ***
-
 <div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
-#### 2. Analysis of observation (data and rules)
-   - Consistency check
-   - [Definition of dimensionless groups](https://github.com/dwweiss/grayboxes/blob/master/doc/modelling/buckingham_pi.pdf)
-   - Data normalization
-   - Definition of unique model output (optional)
-
+#### Analysis of observation
+   - Check data consistency
+   - [Define dimensionless groups](https://github.com/dwweiss/grayboxes/blob/master/doc/modelling/buckingham_pi.pdf)
+   - Normalize data
+   - Define unique model output (optional)
 ***
-
 <div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
-#### 3. Black box model
-   - Removal of unique process output (optional)
-   - Sensitivity of trained model with regard to process input
-   - Limits of process input
-   - Evaluation with process input of observed data
-
+#### Black box model
+   - Remove unique process output (optional)
+   - Train model with variation of model complexity
+   - Measure sensitivity with regard to process input
+   - Define applicable process input ranges
+   - Evaluate with process input of observed data
 ***
-
 <div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
-#### 4. Pool of theoretical submodels
-Experimenting with multiple variants of _f_ (_x_) results in pool of theoretical submodels <em><b>f</b></em> (_x_).   
-  - Sensitivity of models with regard to common input
-  - Limits of common input
-  - Evaluation with common input of observed data
-
+#### Initial operation setup
+  - Perform variations of forward/optimization/inverse operations until initial white box model from work item [[wht]](#pool-of-theoretical-submodels) is ready
+  - Check optimizer performance with regard to the expectations defined in work item [[obj]](#modelling-objective) and correct objective setup if needed  
 ***
-
 <div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
-#### 5. Initial operation setup
-  - Assign best candidate from pool of theoretical submodels to initial white box model
-  - Evaluate performance of initial white box model and trained black box model
-  - 
-
+#### Initial white box model 
+  - Make an easy basic theoretical submodel _f_<sub>0</sub> (_x_) 
+  - Measure sensitivity of model with regard to common input
+  - Define applicable common input ranges
+  - Evaluate with common input of observed data
+  - Assign this _f_<sub>0</sub> (_x_) to initial white box model
 ***
-
 <div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
-#### 6. Light gray box models
-  - Adding of tuning input to models from pool of theoretical submodels <em><b>f</b></em> (_x_)
-  - Sensitivity of models with regard to tuning input
-  - Limits of process input
-  - Evaluation with process input of observed data
-  - Estimation of degree of blackness
-
+#### Second operation setup
+  - Evaluate performance of 
+      - initial white box model and 
+      - black box model
+    by performing selected operation trials  
+  - Select preliminary box model    
+  - Repeat operation until gray box model candidates from work items [[lgr]](#light-gray-box-models), [[dgr]](#dark-gray-box-models-if-no-unique-model-output) or [[mgr]](#medium-gray-box-models) are released for operations  
 ***
-
 <div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
-#### 7. Dark gray box models if no unique model output
-  - Sensitivity of model with regard to process input
-  - Limits of process input
-  - Evaluation with process input of observed data
-  - Estimation of degree of blackness
-
+#### Pool of theoretical submodels
+  - Experiment with multiple variants of _f_ (_x_) 
+  - Collect pool of theoretical submodel candidates <em><b>f</b></em> (_x_)  
+  - Measure sensitivity of models with regard to common input
+  - Define applicable common input ranges
+  - Evaluate with common input of observed data
 ***
-
 <div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
-#### 8. Medium gray box models
-  - Sensitivity of model with regard to process input
-  - Limits of process input
-  - Evaluation with process input of observed data
-  - Estimation of degree of blackness
-
+#### Select gray box model type
+  - Chose
+    1. Light gray box if only fine-tuning of theoretical seems to be required
+    2. Dark gray box if theoretical model does not have unique output
+    3. Medium  gray box otherwise
 ***
-
 <div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
-#### 9. Selection and evaluation of best model candidate
-
-- Degree of blackness
-- Recommendation for regularization of neural networks 
-
+#### Light gray box models
+  - Add tuning parameter to input of models from pool of theoretical submodels <em><b>f</b></em> (_x_)
+  - Measure sensitivity of models with regard to tuning input
+  - Define limits of process input
+  - Evaluate with process input of observed data
+  - Estimate degree of blackness
 ***
-
 <div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
-#### 10. Optimization and inverse problem solution
+#### Dark gray box models if no unique model output
+  - Measure sensitivity of model with regard to process input
+  - Define limits of process input
+  - Evaluate with process input of observed data
+  - Estimate degree of blackness
+***
+<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
 
+#### Medium gray box models
+  - Measure sensitivity of model with regard to process input
+  - Define limits of process input
+  - Evaluate with process input of observed data
+  - Estimate degree of blackness
+***
+<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+
+#### Selection and evaluation of best model candidate
+- Estimate degree of blackness
+- Recommend regularization parameter of neural networks 
+***
+<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+
+#### Second operation setup
+  - Evaluate performance of 
+      - initial white box model and 
+      - black box model
+    by performing selected operation trials  
+  - Select preliminary box model    
+  - Repeat operation until gray box models from work items [[lgr]](#light-gray-box-models), [[dgr]](#dark-gray-box-models-if-no-unique-model-output) or [[mgr]](#medium-gray-box-models) are ready  
+***
+<div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
+
+
+#### Optimization and inverse problem solution
 - Define constraints from modeling objective
 - Define constraints from model sensitivity
-
 ***
-
 <div align="right"><a href="https://github.com/dwweiss/grayboxes/wiki/Home/#grayboxes">Home</a></div>
