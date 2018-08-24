@@ -40,7 +40,7 @@ _repeat_
   - Check optimizer performance with regard to the expectations defined in work item [[Modelling objective]](#modelling-objective) 
   - Correct objective setup in work item [[Modelling objective]](#modelling-objective) if objective definition fails
 
-_until_ initial white box model from work item [[Initial white box model]](#initial-white-box-model) is available
+_until_ initial white box model from work item [[Initial white box model]](#initial-white-box-model) is released
 
 _Delivery_: Initial operation result
 ***
@@ -60,7 +60,7 @@ _repeat_
       - initial white box model and 
       - black box model
   - Check optimizer performance with regard to the expectations defined in work item [[Modelling objective]](#modelling-objective) 
-  - Correct objective setup in work item [[Modelling objective]](#modelling-objective) if objective definition fails
+  - Correct objective setup in work item [[Modelling objective]](#modelling-objective) if operation fails
   - Select best preliminary box model    
 
 _until_ initial gray box models from work item [[Gray box models]](#gray-box-models) are released  
@@ -88,7 +88,7 @@ Chose
 2. Dark  gray box &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : &nbsp; _if theoretical submodel does not have unique output_
 3. Medium  gray box : &nbsp; _otherwise_
 
-_if not dark gray_:
+_if not dark gray box_:
   - Add tuning parameter to input of models from pool of theoretical submodels <em><b>f</b></em> (_x_)
   - Measure sensitivity of models with regard to tuning input
 ***
