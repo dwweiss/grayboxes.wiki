@@ -37,7 +37,7 @@
 > F. Chollet: Deep learning with Python, Manning Publications Co, Shelter Island, NY, 2018, [Pdf](http://www.deeplearningitalia.com/wp-content/uploads/2017/12/Dropbox_Chollet.pdf)
 
 ###### FMI10
-> Modelica Association: Functional Mock-up Interface (**FMI**), 2010-, [fmi-standard.org](http://fmi-standard.org/) [Online; accessed 2018-04-26] 
+> Modelica Association: Functional Mock-up Interface (FMI), 2010-, [fmi-standard.org](http://fmi-standard.org/) [Online; accessed 2018-04-26] 
 
 ###### HAU08
 > J. Hauth: Grey Box Modelling for Nonlinear Systems. PhD thesis, Technische Universität Kaiserslautern, 2008, [Pdf](https://kluedo.ub.uni-kl.de/files/2045/diss.pdf)
