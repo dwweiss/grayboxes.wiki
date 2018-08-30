@@ -77,7 +77,7 @@ _mpi4py.MPI_.COMM_WORLD.Get_size_() or by _psutils_.cpu_count() is causing overh
     def f(x, **kwargs):
         for i in range(10*1000):
             sum = 0
-            for i in range(1000):
+            for j in range(1000):
               sum += 0.001  
         return [sum * 2, sum**2]
 
