@@ -9,8 +9,9 @@ Implementation of gray box models in process modelling
 
 ### Abstract
 
-Data-driven modelling is gaining interest due to the availibility of machine learning tools such as TensorFlow, Keras etc. The success of data-driven tools is bound to the availibility of large data sets. 
-In contrast, multi-purpose packages employing finite element or finite volume methods are not dependent on data. They are often limitated in reproducing the behaviour  of the real process. This is especially true if the process to be modelled has chaotic elements as for instance in welding.
+Data-driven modelling is gaining interest due to the availability of machine learning tools such as TensorFlow, Keras etc. The success of data-driven tools is bound to the availability of large data sets. Estimations beyond the original observation range are very limited.
+
+In contrast, multi-purpose packages employing finite element or finite volume methods are not dependent on data. They are often limited in reproducing the behavior  of the real process. This is especially true if the process to be modeled has chaotic elements as for instance in welding.
 
 A remedy is the combination of theoretical (white box) with empirical (black box) models. Such gray box models lower the expenses of theoretical model development and can be calibrated to observed data, however it is still difficult to estimate the split in the share of the empirical submodel relative to the theoretical one. The availability of such an estimate is essential for evaluation of the model reliability and its further development.  
 
