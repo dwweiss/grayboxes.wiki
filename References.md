@@ -49,6 +49,10 @@ Technology Conference, Budapest, Hungary, 2001, [Pdf](http://www.control.isy.liu
 ###### LJU10 
 > L. Ljung: Approaches to Identification of Nonlinear Systems. Proc. of 29th Chinese Control Conference, 2010, [Pdf](https://pdfs.semanticscholar.org/f1c3/b19aafb9d467de9771d6bf84bb59dff36155.pdf)
 
+###### SCH07
+> C, Schwenk, M.Rethmeier and D. Weiss: Rapid generation of temperature fields for simulation of welding distortions, H. Cerjak, H.K.D.H. Bhadeshia, E. Kozeschnik. (Eds.): Mathematical Modelling of Weld Phenomena 8, 2007, Verlag der Technischen Universität Graz, 
+[Pdf](https://github.com/dwweiss/grayboxes/blob/master/doc/modelling/2006%20Graz%20Schwenk%20et%20al.pdf)
+
 ###### VAL09
 > K. Valen-Sendstad, H. P. Langtangen, B. A. Pettersson Reif, K. A. Mardal: Implementing a k-epsilon Turbulence Model in the FEniCS FiniteElement Programming Environment,  Proc. of Fifth National Conference on Computational Mechanics (MekIT'09), 2009, [Pdf](https://www.researchgate.net/publication/51994398_Implementing_a_k-epsilon_Turbulence_Model_in_the_FEniCS_Finite_Element_Programming_Environment), [Code](https://launchpad.net/cbcpdesys/+download)
 
