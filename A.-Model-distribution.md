@@ -170,18 +170,18 @@ families will be converted to cooperator relationships, see
     Henrik = Base('henrik')
     Jytte = Base('jytte')
     Jens = Base('jens')
-    JensenFamily.setFollower([Henrik, Jytte, Jens])
+    JensenFamily.set_follower([Henrik, Jytte, Jens])
 
     ChristensenFamily = Base('christensenFamily')
     Sanne = Base('sanne')
     Pia = Base('pia')
-    ChristensenFamily.setFollower([Sanne, Pia])
+    ChristensenFamily.set_follower([Sanne, Pia])
 
     # engagement of Jens with Sanne (figure 5)
-    JensenFamily.setCooperator(Sanne)  # Sanne becomes cooperator ofJens'family
-    Sanne.setCooperator(Jens)          # Jens becomes cooperator of Sanne
-                                       # Note: Here setCooperator() is
-                                       #     identical to setFollower() be-
+    JensenFamily.set_cooperator(Sanne)  # Sanne becomes cooperator ofJens'family
+    Sanne.set_cooperator(Jens)          # Jens becomes cooperator of Sanne
+                                      # Note: Here set_cooperator() is
+                                      #     identical to set_follower() be-
                                        #     cause object has a already leader
     print(JensenFamily)
     print(ChristensenFamily)
@@ -196,15 +196,15 @@ families will be converted to cooperator relationships, see
     ChristensenFamily()                # call Jens' pre(), task(), post() once
 
     # relationship checks
-    b =         JensenFamily.isCooperator('jens')     # b: False
-    b =         JensenFamily.isCooperator('sanne')    # b: True
+    b =         JensenFamily.is_cooperator('jens')     # b: False
+    b =         JensenFamily.is_cooperator('sanne')    # b: True
     b =      id(JensenFamily) == id(Jens.leader())    # b: True
     b =      id(JensenFamily) == id(Sanne.leader())   # b: False
     p =         JensenFamily['jens']                  # p: not None
     p =         JensenFamily['sanne']                 # p: None
 
-    b =    ChristensenFamily.isCooperator('jens')     # b: True
-    b =    ChristensenFamily.isCooperator('sanne')    # b: False
+    b =    ChristensenFamily.is_cooperator('jens')     # b: True
+    b =    ChristensenFamily.is_cooperator('sanne')    # b: False
     b = id(ChristensenFamily) == id(Jens.leader())    # b: False
     b = id(ChristensenFamily) == id(Sanne.leader())   # b: True
     p =    ChristensenFamily['jens']                  # p: None
@@ -246,11 +246,11 @@ line).
     Henrik = Base('henrik')
     Jytte = Base('jytte')
     Jens = Base('jens')
-    JensenFamily.setFollower([Henrik, Jytte, Jens])
+    JensenFamily.set_follower([Henrik, Jytte, Jens])
     ChristensenFamily = Base('christensenFamily')
     Sanne = Base('sanne')
     Pia = Base('pia')
-    ChristensenFamily.setFollower([Sanne, Pia])
+    ChristensenFamily.set_follower([Sanne, Pia])
 
     # now Jensen and Christensen families release Jens and Sanne from their
     # followerships, Jens and Sanne become followers of the new Jensen Junior
@@ -258,17 +258,17 @@ line).
     JensenJuniorFamily = Base('jensenJuniorFamily')
           JensenFamily.release(Jens)
      ChristensenFamily.release(Sanne)
-    JensenJuniorFamily.setFollower([Jens, Sanne])
-          JensenFamily.setCooperator(Jens)
-     ChristensenFamily.setCooperator(Sanne)
+    JensenJuniorFamily.set_follower([Jens, Sanne])
+          JensenFamily.set_cooperator(Jens)
+     ChristensenFamily.set_cooperator(Sanne)
 
     # finally, Jensen Junior family becomes follower of Jensen family and
     # cooperator of Christensen family
-         JensenFamily.setFollower(JensenJuniorFamily)
-    ChristensenFamily.setCooperator(JensenJuniorFamily)
+         JensenFamily.set_follower(JensenJuniorFamily)
+    ChristensenFamily.set_cooperator(JensenJuniorFamily)
 
-    # hasLeader = JensenJuniorFamily.leader() is not None     # hasLeader: True
-    nLevel = JensenJuniorFamily.treeLevel()    # nLevel: 1, directly below root
+    # has_leader = JensenJuniorFamily.leader() is not None     # has_leader: True
+    n_level = JensenJuniorFamily.treeLevel()    # nLevel: 1, directly below root
 
     # call both leaders
     JensenFamily()
@@ -278,11 +278,11 @@ line).
     # originating families because the Jensen Jr. family can be an independent
     # object without leader
     JensenFamily.release(JensenJuniorFamily)
-    JensenFamily.setCooperator(JensenJuniorFamily)
+    JensenFamily.set_cooperator(JensenJuniorFamily)
 
     # relationship checks
-    hasLeader = JensenJuniorFamily.leader() is not None      # hasLeader: False
-    nLevel = JensenJuniorFamily.treeLevel()             # nLevel: 0, top leader
+    has_leader = JensenJuniorFamily.leader() is not None      # has_leader: False
+    n_level = JensenJuniorFamily.tree_level()             # nLevel: 0, top leader
 
     # call first leader
     JensenFamily()
