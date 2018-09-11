@@ -6,8 +6,8 @@
 ### Content
 
 1. [Parallelization options](#1-parallelization-options)
-2. [Method BoxModel.predict()](#2-method-modelpredict)
-3. [External function f(x)](#3-external-function-fx)
+2. [Method _BoxModel.predict_()](#2-method-modelpredict)
+3. [External function _f_(_x_)](#3-external-function-fx)
 
 ***
 
