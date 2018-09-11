@@ -36,24 +36,24 @@ MPI (message passing interface) is employed for execution of _f(x)_ on multiple 
     import mpi4py.MPI
     comm = MPI.COMM_WORLD
     rank = comm.Get_rank()
-    nProc = comm.Get_size()
+    n_proc = comm.Get_size()
 
     # splits single 2D input array and distributes input to multiple cores
     if rank == 0:
-        xAll = xSplit(x, nProc)
+        x_all = split(x, n_proc)
     else:
-        xAll = None
-    xProc = comm.scatter(xAll, 0)
+        x_all = None
+    x_proc = comm.scatter(x_all, 0)
 
     # executes method f(x) on multiple cores 
-    yProc = []
-    for xPoint in xProc:
-        yPoint = self.f(xPoint, **kwargs) if xPoint[0] != np.inf else [np.inf]
-        yProc.append(yPoint)
+    y_proc = []
+    for x_point in x_proc:
+        y_point = self.f(x_point, **kwargs) if x_point[0] != np.inf else [np.inf]
+        y_proc.append(y_point)
 
     # collect output from multiple cores and merge to single 2D output array
-    yAll = comm.gather(yProc, 0)
-    y = yMerge(yAll)
+    y_all = comm.gather(y_proc, 0)
+    y = merge(y_all)
  
 ###### Figure 2.1 Parallelization of method BoxModel.predict()
 
@@ -110,7 +110,7 @@ Parallelization when executing external codes can be done with _subprocess_.chec
 > worker.py
    
     x = np.loads(sys.stdin.buffer.read())
-    nPoint, nInp = x.shape
+    n_point, n_inp = x.shape
 
     y = x * 1.1 + 2  # example function
 
