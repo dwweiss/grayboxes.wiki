@@ -103,11 +103,11 @@ Leader objects have limited permissions when interacting with cooperators:
    array of references to all of its followers. A leader can destroy its
    followers.
  - In an authoritarian relationship communication can be initiated by both the potential leader calling
-   _setFollower_() or the potential follower calling _setLeader_().
+   _set_follower_() or the potential follower calling _set_leader_().
  - A cooperator keeps its direct leader if invited to the array of
    followers of another leader. The invitation is initiated by the foreign
-   leader calling _setCooperator_(). If the leader of the future cooperator
-   is _None_, a call of _setFollower_() is identical to _setCooperator_().
+   leader calling _set_cooperator_(). If the leader of the future cooperator
+   is _None_, a call of _set_follower_() is identical to _set_cooperator_().
  - A leader is not able to destruct a cooperator, but it can call its
    pre-process, task and post-process, it can assign a new file path or
    modify basic settings such as silent mode.
