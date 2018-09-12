@@ -6,7 +6,7 @@ This sections presents selected commands useful for model creation.
 - Numpy arrays: [Merge](#merge-rows) rows, [Merge](#merge-columns) columns, [Split](#split-columns) columns
 - Call [external code](#call-external-code)
 - [Execute script](#execution-of-scripts-in-windows-file-manager) in Windows file manager
-- [Plotting](#plotting)
+<!-- - [Plotting](#plotting) -->
 
 ***
 
@@ -100,7 +100,7 @@ Assignment of a new method to a class instance with access to _self_.* members. 
 4. Now this python script starts with double-click in file manager
 
 ***
-
+<!--
 ### Plotting
 
 ##### Line color
@@ -113,3 +113,4 @@ Line colors can be chosen out of different color lists. The default color cycle 
 Example:
 
     plt.plot(x, y, c='tab:gray')
+-->
