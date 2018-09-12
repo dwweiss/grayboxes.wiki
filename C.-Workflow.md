@@ -12,10 +12,17 @@ This section describes the workflow for operations on box models with theoretica
 - [Select box model type](#select-box-model-type)
 - [Gray box models](#gray-box-models)
 - [Final operation setup](#final-operation-setup)
+
 ***
+
+<div align="center">
 
 ![](https://github.com/dwweiss/grayboxes/blob/master/doc/fig/workflow.png)
 ###### Figure 1: Workflow
+
+</div>
+
+***
 
 #### Modelling objective
    - Differentiate into inverse problem, optimization, failure analysis
