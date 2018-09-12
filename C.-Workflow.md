@@ -5,13 +5,13 @@ This section describes the workflow for operations on box models with theoretica
 - [Modelling objective](#modelling-objective)
 - [Analysis of observation](#analysis-of-observation)
 - [Black box model](#black-box-model)
-- [Initial operation setup](#initial-operation-setup)
+- [Initial operation run](#initial-operation-run)
 - [Initial white box model](#initial-white-box-model)
-- [Intermediate operation setup](#intermediate-operation-setup)
+- [Intermediate operation run](#intermediate-operation-run)
 - [Pool of theoretical submodels](#pool-of-theoretical-submodels)
 - [Select box model type](#select-box-model-type)
 - [Gray box models](#gray-box-models)
-- [Final operation setup](#final-operation-setup)
+- [Final operation run](#final-operation-run)
 
 ***
 
@@ -44,7 +44,7 @@ This section describes the workflow for operations on box models with theoretica
    - Evaluate with process input of observed data
 ***
 
-#### Initial operation setup
+#### Initial operation run
 _repeat_
   - Perform variations of forward/optimization/inverse operations
   - Check optimizer performance with regard to the expectations defined in work item [[Modelling objective]](#modelling-objective) 
@@ -63,7 +63,7 @@ _Delivery_: Initial operation result
   - Assign this _f_<sub>0</sub> (_x_) to initial white box model
 ***
 
-#### Intermediate operation setup
+#### Intermediate operation run
 
 _repeat_
   - Perform variations of forward/optimization/inverse operations on
@@ -115,7 +115,7 @@ _until final time reached_
 _Note:_ work item [[Gray box models]](#gray-box-models) is ongoing as a parallel activity   
 ***
 
-#### Final operation setup
+#### Final operation run
 _repeat_
   - Perform operation according to model objective with actual gray box model variants from ongoing work item [[Gray box models]](#gray-box-models)
 
