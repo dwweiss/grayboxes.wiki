@@ -14,7 +14,7 @@ This section describes the workflow for operations on box models with theoretica
 - [Final operation setup](#final-operation-setup)
 ***
 
-![](https://github.com/dwweiss/grayboxes/blob/master/doc/fig/workflow1.png)
+![](https://github.com/dwweiss/grayboxes/blob/master/doc/fig/workflow.png)
 ###### Figure 1: Workflow
 
 #### Modelling objective
