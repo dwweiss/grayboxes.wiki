@@ -1,6 +1,6 @@
 ### Content
 
-This section describes the workflow for operations on box models with theoretical submodels
+This section describes the workflow for operations on box models with theoretical submodels, [Fig. 1](https://github.com/dwweiss/grayboxes/wiki/C.-Workflow/_edit#figure-1-workflow)
 
 - [Modelling objective](#modelling-objective)
 - [Analysis of observation](#analysis-of-observation)
@@ -13,6 +13,9 @@ This section describes the workflow for operations on box models with theoretica
 - [Gray box models](#gray-box-models)
 - [Final operation setup](#final-operation-setup)
 ***
+
+![](https://github.com/dwweiss/grayboxes/blob/master/doc/fig/workflow1.png)
+###### Figure 1: Workflow
 
 #### Modelling objective
    - Differentiate into inverse problem, optimization, failure analysis
