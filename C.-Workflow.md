@@ -1,6 +1,7 @@
 ### Content
 
-This section describes the workflow for operations on box models with theoretical submodels, [Fig. 1](https://github.com/dwweiss/grayboxes/wiki/C.-Workflow/_edit#figure-1-workflow)
+This section describes the workflow for development of box models with theoretical submodels and application of operation on box models, see [Fig. 1](https://github.com/dwweiss/grayboxes/wiki/C.-Workflow/_edit#figure-1-workflow).
+
 
 - [Modelling objective](#modelling-objective)
 - [Analysis of observation](#analysis-of-observation)
@@ -18,7 +19,7 @@ This section describes the workflow for operations on box models with theoretica
 
 <div align="center">
 
-![](https://github.com/dwweiss/grayboxes/blob/master/doc/fig/workflow3.png)
+![](https://github.com/dwweiss/grayboxes/blob/master/doc/fig/workflow.png)
 ###### Figure 1: Workflow
 
 </div>
