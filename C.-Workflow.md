@@ -17,7 +17,7 @@ This section describes the workflow for operations on box models with theoretica
 
 <div align="center">
 
-![](https://github.com/dwweiss/grayboxes/blob/master/doc/fig/workflow.png)
+![](https://github.com/dwweiss/grayboxes/blob/master/doc/fig/workflow3.png)
 ###### Figure 1: Workflow
 
 </div>
