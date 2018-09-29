@@ -1,6 +1,6 @@
 ### Content
 
-This sections presents selected commands useful for model creation.
+This section presents few hints for model implementation.
 
 - [Replace a method](#replace-class-method) of a class instance
 - Numpy arrays: [Merge](#merge-rows) rows, [Merge](#merge-columns) columns, [Split](#split-columns) columns
