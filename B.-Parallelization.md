@@ -16,7 +16,7 @@
 Parallelization is supported in the following ways:
 
 - Execution of _BoxModel.predict_() on multiple cores when
-    - performing multiple forward simulation
+    - performing multiple forward simulations
     - cross-wise scanning in sensitivity analysis 
     - calculating mean square sum in light gray box training
     - computing set of results for local training of medium gray box
