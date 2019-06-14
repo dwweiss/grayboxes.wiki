@@ -11,7 +11,7 @@
 -->
 
 #### Scipy
-- [Scipy Lecture Notes](www.scipy-lectures.org/index.html)  
+- [Scipy Lecture Notes](http://www.scipy-lectures.org/index.html)  
 
 #### Neural Network
 - [NeuroLab](https://code.google.com/archive/p/neurolab/)
