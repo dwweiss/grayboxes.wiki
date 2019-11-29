@@ -94,7 +94,7 @@ Assignment of a new method to a class instance with access to _self_.* members. 
 1. Install Python 3.0 or newer
 2. Find location of "python.exe" employing windows command _where_:
 
-       > where /R c:/ python*.exe
+       > where /R c:\ python*.exe
 
 3. In file manager: [Properties] -> [Change] -> [Browse] to: 'python*.exe'
 4. Now this python script starts with double-click in file manager
