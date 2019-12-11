@@ -51,7 +51,7 @@ Assignment of a new method to a class instance with access to _self_.* members. 
                   [3, 4]])               [44, 55, 66]])                      [3,4, 44,55,66]]
     
 #### Split columns
-    # '1' column. and '5' columns exclusive the first one 
+    # '1' column and '5' columns exclusive the first one 
     x0, x1 = np.hsplit(z, [1, 4]),  x0 = [[1],  x1 = [[2, 11,22,33],
                                           [3]]        [4, 44,55,66]]
     # '3' columns, and '5' columns exclusive the first three ones 
