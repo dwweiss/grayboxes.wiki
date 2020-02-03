@@ -27,6 +27,9 @@
 
 ### Publications
 
+###### ABA15
+> M. Abadi et al: **TensorFlow**: Large-Scale Machine Learning on Heterogeneous Systems, 2015, [Online; accessed 2020-02-03], [Pdf](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45166.pdf)
+
 ###### BAC11
 > P. Bacher, H. Madsen: Identifying suitable models for the heat dynamics of buildings, Energy and Buildings 43 (2011) 1511–1522, [Pdf](http://henrikmadsen.org/wp-content/uploads/2014/05/Journal_article_-_2011_-_Identifying_suitable_models_for_the_heat_dynamics_of_buildings.pdf)
 
