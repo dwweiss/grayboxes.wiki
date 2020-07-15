@@ -33,7 +33,7 @@ This section describes the workflow for development of box models with theoretic
 
 #### Analysis of observation
    - Check data consistency
-   - [Define dimensionless groups](https://github.com/dwweiss/grayboxes/blob/master/doc/modelling/buckingham_pi.pdf)
+   - [Define dimensionless groups](https://github.com/dwweiss/grayboxes/blob/master/doc/modelling/buckingham_pi.pdf), see [dimensionless_quantities](https://en.wikipedia.org/wiki/List_of_dimensionless_quantities)
    - Normalize data
    - Define unique model output (optional)
 ***
