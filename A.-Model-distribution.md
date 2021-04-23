@@ -268,7 +268,7 @@ line).
     ChristensenFamily.set_cooperator(JensenJuniorFamily)
 
     # has_leader = JensenJuniorFamily.leader() is not None   # has_leader: True
-    n_level = JensenJuniorFamily.treeLevel()  # n_level: 1, directly below root
+    n_level = JensenJuniorFamily.tree_level()  # n_level: 1, directly below root
 
     # call both leaders
     JensenFamily()
