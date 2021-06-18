@@ -88,16 +88,16 @@ Assignment of a new method to a class instance with access to _self_.* members. 
 
             print('x:', x, '\ny:', y)
 
-The script shown above contains both the functionality of the master and of the follower process. In the _else_ branch,
-the master creates an array _x_, dumps _x_ to string _s_, gets its own filename from the operating system, calls the follower with input _s_, and reads the output _y_ of the follower from _sys.stdout_: 
+The script shown above contains both the functionality of the master and of the follower process. In the _else_-branch,
+the master creates an array _X2D_, dumps _X2D_ to string _s_, gets its own filename from the operating system, calls the follower with input _s_ and program argument _'follower'_, and reads the output _Y2D_ of the follower from _sys.stdout_ : 
 
-    x = np.arange(30).reshape(10, 3)
-    s = pickle.dumps(x)
+    X2D = np.arange(30).reshape(10, 3)
+    s = pickle.dumps(X2D)
     function = os.path.basename(__file__)
     result = subprocess.check_output([sys.executable, function, 'follower'], input=s)
-    y = pickle.loads(result) 
+    Y2D = pickle.loads(result) 
 
-In the inner _if_ branch of the script, the follower reads its input as string _s_ from _sys.stdin_. String _s_ is converted to array _x2D_, the output _y2D_ is computed, _y2D_ is dumped to a string _s_, and string _s_ to written to _sys.stdout_:
+In the inner _if_-branch of the script, the follower reads its input as string _s_ from _sys.stdin_. String _s_ is converted to array _x2D_, the output _y2D_ is computed, _y2D_ is dumped to a string _s_, and string _s_ to written to _sys.stdout_ :
 
     s = sys.stdin.buffer.read()
     x2D = pickle.loads(s)
