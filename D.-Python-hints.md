@@ -8,6 +8,7 @@ This section presents few hints for model implementation.
 - [Execute script](#execution-of-scripts-in-windows-file-manager) in Windows file manager
 <!-- - [Plotting](#plotting) -->
 
+
 ***
 
 ### Replace class method
@@ -80,12 +81,29 @@ Assignment of a new method to a class instance with access to _self_.* members. 
 
             sys.stdout.buffer.write(pickle.dumps(np.array(y2D)))
         else:
-            x = np.arange(6).reshape(2, 3)
+            x = np.arange(30).reshape(10, 3)
 
             y = pickle.loads(subprocess.check_output(
                   [sys.executable, function, 'worker'], input=pickle.dumps(x)))
 
             print('x:', x, '\ny:', y)
+
+The script shown above contains both the functionality of the master and of the follower process. In the _else_ branch,
+the master creates an array _x_, dumps _x_ to string _s_, gets its own filename from the operating system, calls the follower with input _s_, and reads the output _y_ of the follower from _sys.stdout_: 
+
+    x = np.arange(30).reshape(10, 3)
+    s = pickle.dumps(x)
+    function = os.path.basename(__file__)
+    result = subprocess.check_output([sys.executable, function, 'follower'], input=s)
+    y = pickle.loads(result) 
+
+In the inner _if_ branch of the script, the follower reads its input as string _s_ from _sys.stdin_. String _s_ is converted to array _x2D_, the output _y2D_ is computed, _y2D_ is dumped to a string _s_, and string _s_ to written to _sys.stdout_:
+
+    s = sys.stdin.buffer.read()
+    x2D = pickle.loads(s)
+    y2D = np.array([x[0] + x[1] * x[2] for x in x2D])
+    s = pickle.dumps(y2D)
+    sys.stdout.buffer.write(s)
 
 ***
 
