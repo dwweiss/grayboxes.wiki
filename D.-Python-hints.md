@@ -97,7 +97,7 @@ the master creates an array _X2D_, dumps _X2D_ to string _s_, gets its own filen
     result = subprocess.check_output([sys.executable, function, 'follower'], input=s)
     Y2D = pickle.loads(result) 
 
-In the inner _if_-branch of the script, the follower reads its input as string _s_ from _sys.stdin_. String _s_ is converted to array _x2D_, the output _y2D_ is computed, _y2D_ is dumped to a string _s_, and string _s_ to written to _sys.stdout_ :
+In the inner _if_-branch of the script, the follower reads its input as string _s_ from _sys.stdin_. String _s_ is converted to array _x2D_, the output _y2D_ is computed, _y2D_ is dumped to a string _s_, and string _s_ is written to _sys.stdout_ :
 
     s = sys.stdin.buffer.read()
     x2D = pickle.loads(s)
