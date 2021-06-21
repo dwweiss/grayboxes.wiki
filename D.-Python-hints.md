@@ -89,7 +89,7 @@ Assignment of a new method to a class instance with access to _self_.* members. 
             print('x:', x, '\ny:', y)
 
 The script shown above contains both the functionality of the master and of the follower process. In the _else_-branch,
-the master creates an array _X2D_, dumps _X2D_ to string _s_, gets its own filename from the operating system, calls the follower with input _s_ and program argument _'follower'_, and reads the output _Y2D_ of the follower from _sys.stdout_ : 
+the master creates an array _X2D_, dumps _X2D_ to string _s_, gets its own filename _function_ from the operating system, calls the follower with input _s_ and program argument _'follower'_, and reads the output _Y2D_ of the follower from _sys.stdout_ : 
 
     X2D = np.arange(30).reshape(10, 3)
     s = pickle.dumps(X2D)
