@@ -68,6 +68,12 @@ Assignment of a new method to a class instance with access to _self_.* members. 
     This script contains both master and worker process code
     ---------------------------------------------------------------------------
 
+    import numpy as np
+    import os
+    import pickle
+    import subprocess
+    import sys
+
     if __name__ == '__main__':
         function = os.path.basename(__file__)
 
