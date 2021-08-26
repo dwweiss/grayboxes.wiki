@@ -72,7 +72,7 @@ Models implemented with _grayboxes_ are typically called via _mpiexec_ if parall
 The number of cores passed to _mpiexec_ should not exceed the number of physical cores as returned by  _psutils_.cpu_count(logical=False). Using the number of logical cores as returned by 
 _mpi4py.MPI_.COMM_WORLD.Get_size_() or by _psutils_.cpu_count() is causing overhead without reducing the wall clock time. 
 
-[Fig. 2.3](#figure-23--wall-clock-time-vs-process-number-2-for-loops) shows exemplary the wall clock time versus the number of processes for executing the snippet below 500 times on two Intel Xeon 5690 (3.5 GHz, 192 GByte RAM) with 12 physical cores and 24 logical cores, see full code [test_parallel.py](https://github.com/dwweiss/grayboxes/blob/master/tests/test_parallel.py#L92). While the wall clock time decreases for a number of processes up to 12, the wall clock time remains almost constant for numbers between 13 and 24 due to the relatively small size of the passed messages of 8 kbytes.     
+[Fig. 2.3](#figure-23--wall-clock-time-vs-process-number-2-for-loops) shows exemplary the wall clock time versus the number of processes for executing the snippet below 500 times on two Intel Xeon 5690 (3.5 GHz, 192 GByte RAM) with 12 physical cores and 24 logical cores, see full code [test_parallel.py](https://github.com/dwweiss/grayboxes/blob/master/test/test_parallel.py#L92). While the wall clock time decreases for a number of processes up to 12, the wall clock time remains almost constant for numbers between 13 and 24 due to the relatively small size of the passed messages of 8 kbytes.     
 
     def f(x, **kwargs):
         for i in range(10*1000):
