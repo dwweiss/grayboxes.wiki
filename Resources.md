@@ -13,10 +13,11 @@
 #### Scipy
 - [Scipy Lecture Notes](http://www.scipy-lectures.org/index.html)  
 
-#### Neural Network
+#### Back box modelling
 - [NeuroLab](https://code.google.com/archive/p/neurolab/)
-- [Keras](https://keras.io) (deep learning)
-- [TensorFlow](https://www.tensorflow.org/install/) (Google)
+- [Keras](https://keras.io)
+- [TensorFlow](https://www.tensorflow.org/install/)
+- [PyTorch](https://pytorch.org/)
 
 <!-- 
 #### Finite Element Method
@@ -40,7 +41,7 @@
            [[general]](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
            [[tables]](https://www.tablesgenerator.com/markdown_tables)
 
-- Latex [[latex commands]](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)           
+- Latex [latex commands](https://oeis.org/wiki/List_of_LaTeX_mathematical_symbols)           
 
 - Html [[general]](https://www.w3schools.com/html/default.asp)
    [[special1]](http://www.htmlhelp.com/reference/html40/entities/symbols.html)
