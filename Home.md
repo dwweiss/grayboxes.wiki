@@ -16,7 +16,7 @@ In contrast, multi-purpose solver packages employing numerical methods for solvi
 
 A remedy is the combination of theoretical (white box) with empirical (black box) models. Such hybrid (gray box) models have the potential to lower the expenses of theoretical model development and can be calibrated to both the quality and quantity of observed data.
 
-However, it is still difficult to estimate the split in the share of the empirical submodel relative to the theoretical one. *grayboxes* contribute to finding the optimal split and improving model reliability.
+However, it is still difficult to estimate the split in the share of the empirical submodel relative to the theoretical one. *grayboxes* contributes to finding the optimal split and improving model reliability.
 
 A Python framework for the implementation of white box, gray box, and black box models is provided. The generic box model concept, along with the possibility to distribute theoretical submodels across subdomains, supports collaboration.
 
