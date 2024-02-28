@@ -9,7 +9,7 @@ Implementation of gray box models in process modelling
 
 ### Abstract
 
-Data-driven modelling is gaining interest due to the availability of machine learning tools such as TensorFlow, Keras etc. The success of data-driven tools is bound to the availability of large data sets. Estimations beyond the original observation range are very limited.
+Data-driven modelling is gaining interest due to the availability of machine learning tools such as TensorFlow, Torch, Neurolab etc. The success of data-driven tools is bound to the availability of large data sets. Estimations beyond the original observation range are very limited.
 
 In contrast, multi-purpose packages employing finite element or finite volume methods are not dependent on data. They are often limited in reproducing the behavior of processes with chaotic elements as for instance in welding.
 
