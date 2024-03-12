@@ -12,6 +12,9 @@
 ###### NLB15
 > E. Zuev: **Neurolab**, 2015-02-06, [pypi.python.org/pypi/neurolab](https://pypi.python.org/pypi/neurolab) [Online; accessed 2018-01-23]
 
+###### PAS24
+> A. Paszke, S. Gross, S. Chintala, G. Chanan: **PyTorch**, 2024-03-12, [github.com/pytorch](https://github.com/pytorch/pytorch) [Online; accessed 2024-03-12]
+
 ###### PYF10
 > Modelon AB: **PyFMI** on [jmodelica.org](http://www.jmodelica.org/page/4924), 2010-, [Online; accessed 2018-04-26], [Pdf](https://pypi.org/project/PyFMI/) 
  
